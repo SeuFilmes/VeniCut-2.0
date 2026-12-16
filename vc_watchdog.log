@@ -1,0 +1,119 @@
+[15:06:08] watchdog ativo, vigiando pid=21144, estado=D:\venicut 1.0\vc_estado.json
+[15:08:11] pid 21144 sumiu - verificando se precisa restaurar a rede
+[15:08:11] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:08:27] watchdog ativo, vigiando pid=16652, estado=D:\venicut 1.0\vc_estado.json
+[15:11:39] pid 16652 sumiu - verificando se precisa restaurar a rede
+[15:11:39] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:15:05] watchdog ativo, vigiando pid=25392, estado=D:\venicut 1.0\vc_estado.json
+[15:16:54] pid 25392 sumiu - verificando se precisa restaurar a rede
+[15:16:54] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:19:33] watchdog ativo, vigiando pid=12180, estado=D:\venicut 1.0\vc_estado.json
+[15:22:12] pid 12180 sumiu - verificando se precisa restaurar a rede
+[15:22:12] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:22:23] watchdog ativo, vigiando pid=11576, estado=D:\venicut 1.0\vc_estado.json
+[15:25:13] pid 11576 sumiu - verificando se precisa restaurar a rede
+[15:25:13] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:29:35] watchdog ativo, vigiando pid=15716, estado=D:\venicut 1.0\vc_estado.json
+[15:31:06] pid 15716 sumiu - verificando se precisa restaurar a rede
+[15:31:06] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:32:57] watchdog ativo, vigiando pid=16740, estado=D:\venicut 1.0\vc_estado.json
+[15:34:48] pid 16740 sumiu - verificando se precisa restaurar a rede
+[15:34:48] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:35:30] watchdog ativo, vigiando pid=27452, estado=D:\venicut 1.0\vc_estado.json
+[15:37:24] pid 27452 sumiu - verificando se precisa restaurar a rede
+[15:37:24] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:42:47] watchdog ativo, vigiando pid=4048, estado=D:\venicut 1.0\vc_estado.json
+[15:45:38] pid 4048 sumiu - verificando se precisa restaurar a rede
+[15:45:38] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[15:46:05] watchdog ativo, vigiando pid=26416, estado=D:\venicut 1.0\vc_estado.json
+[15:48:08] pid 26416 sumiu - verificando se precisa restaurar a rede
+[15:48:08] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[17:46:29] watchdog ativo, vigiando pid=14544, estado=D:\venicut 1.0\vc_estado.json
+[17:46:56] pid 14544 sumiu - verificando se precisa restaurar a rede
+[17:46:56] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[17:47:15] watchdog ativo, vigiando pid=28428, estado=D:\venicut 1.0\vc_estado.json
+[17:49:21] pid 28428 sumiu - verificando se precisa restaurar a rede
+[17:49:21] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[17:50:56] watchdog ativo, vigiando pid=20252, estado=D:\venicut 1.0\vc_estado.json
+[17:55:51] pid 20252 sumiu - verificando se precisa restaurar a rede
+[17:55:51] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[17:56:37] watchdog ativo, vigiando pid=16888, estado=D:\venicut 1.0\vc_estado.json
+[17:56:48] pid 16888 sumiu - verificando se precisa restaurar a rede
+[17:56:48] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[17:57:07] watchdog ativo, vigiando pid=26344, estado=D:\venicut 1.0\vc_estado.json
+[18:00:51] pid 26344 sumiu - verificando se precisa restaurar a rede
+[18:00:51] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[22:55:50] watchdog ativo, vigiando pid=340, estado=D:\venicut 1.0\vc_estado.json
+[23:00:09] pid 340 sumiu - verificando se precisa restaurar a rede
+[23:00:09] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[08:02:22] watchdog ativo, vigiando pid=21280, estado=D:\venicut 1.0\vc_estado.json
+[08:05:41] pid 21280 sumiu - verificando se precisa restaurar a rede
+[08:05:41] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[08:07:19] watchdog ativo, vigiando pid=14384, estado=D:\venicut 1.0\vc_estado.json
+[08:11:30] pid 14384 sumiu - verificando se precisa restaurar a rede
+[08:11:30] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[08:14:02] watchdog ativo, vigiando pid=4028, estado=D:\venicut 1.0\vc_estado.json
+[08:14:35] pid 4028 sumiu - verificando se precisa restaurar a rede
+[08:14:35] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[08:22:41] watchdog ativo, vigiando pid=8224, estado=D:\venicut 1.0\vc_estado.json
+[08:25:22] pid 8224 sumiu - verificando se precisa restaurar a rede
+[08:25:23] restaurando a partir do ultimo estado conhecido: {'iface': 'Wi-Fi', 'my_mac': 'f4:3b:d8:5c:55:e9', 'gw_ip': '192.168.0.1', 'gw_mac': '78:9a:18:00:c8:e9', 'modo_fwd': 'sistema', 'ra_ativo': False, 'pares': [['192.168.0.40', '5c:60:ba:b1:30:7b', 'spy'], ['192.168.0.71', '20:23:51:c8:3c:a4', 'spy'], ['192.168.0.41', '5c:60:ba:b1:30:3d', 'spy'], ['192.168.0.72', '98:ba:5f:91:50:d1', 'spy'], ['192.168.0.73', '30:68:93:6d:58:fe', 'spy'], ['192.168.0.74', '30:68:93:6d:53:b4', 'spy'], ['192.168.0.43', 'e4:3a:6e:91:b8:83', 'spy'], ['192.168.0.134', 'ba:f5:e4:5f:9d:9e', 'spy'], ['192.168.0.44', 'e4:3a:6e:91:b9:54', 'spy'], ['192.168.0.45', 'e4:3a:6e:91:b9:fc', 'spy'], ['192.168.0.46', '5c:60:ba:b1:30:8a', 'spy'], ['192.168.0.42', '5c:f3:70:dd:09:ed', 'spy'], ['192.168.0.47', 'e4:3a:6e:91:b8:19', 'spy'], ['192.168.0.8', '38:9a:f6:d3:ef:c7', 'spy'], ['192.168.0.9', 'ac:1e:a9:0a:53:6b', 'spy'], ['192.168.0.11', 'ac:1e:a9:13:f4:27', 'spy'], ['192.168.0.14', '5c:60:ba:b1:20:ec', 'spy'], ['192.168.0.15', '5c:60:ba:b1:20:65', 'spy'], ['192.168.0.49', '14:d4:24:f8:61:2d', 'spy'], ['192.168.0.7', '10:b6:76:d4:91:6e', 'spy'], ['192.168.0.10', '10:b6:76:d5:f5:ce', 'spy'], ['192.168.0.13', '10:b6:76:d5:16:58', 'spy'], ['192.168.0.30', '10:b6:76:d5:26:e1', 'spy'], ['192.168.0.32', '10:b6:76:d5:26:cb', 'spy'], ['192.168.0.34', '38:e3:9f:75:7c:17', 'spy'], ['192.168.0.35', '10:b6:76:d4:81:d7', 'spy'], ['192.168.0.36', '10:b6:76:d4:71:85', 'spy'], ['192.168.0.37', '10:b6:76:d5:26:04', 'spy'], ['192.168.0.38', '10:b6:76:d4:91:bb', 'spy'], ['192.168.0.39', '5c:60:ba:b1:30:b6', 'spy'], ['192.168.0.50', '5c:60:ba:b1:30:21', 'spy'], ['192.168.0.51', '10:b6:76:d4:71:87', 'spy'], ['192.168.0.53', '10:b6:76:d5:16:fe', 'spy'], ['192.168.0.64', '10:b6:76:d4:81:4c', 'spy'], ['192.168.0.65', '78:45:58:b5:56:99', 'spy'], ['192.168.0.66', '30:68:93:cc:00:82', 'spy'], ['192.168.0.67', 'e4:3a:6e:91:ba:99', 'spy'], ['192.168.0.77', '5c:f3:70:dd:08:d4', 'spy'], ['192.168.0.87', '10:b6:76:d5:16:57', 'spy'], ['192.168.0.97', 'e4:3a:6e:91:b9:4d', 'spy'], ['192.168.0.129', 'd2:49:a3:df:c7:60', 'spy'], ['192.168.0.157', '5c:f3:70:dd:05:dd', 'spy'], ['192.168.0.194', '5c:60:ba:b1:20:ff', 'spy'], ['192.168.0.195', '5c:60:ba:b1:30:00', 'spy'], ['192.168.0.225', '5c:60:ba:b1:30:ad', 'spy'], ['192.168.0.160', 'c6:23:42:7e:5c:9e', 'spy'], ['192.168.0.159', '4c:cf:7c:76:37:ec', 'spy']], 'bloqueados_fw': []}
+[08:25:25] ARP restaurado para 192.168.0.40 (5c:60:ba:b1:30:7b)
+[08:25:25] ARP restaurado para 192.168.0.71 (20:23:51:c8:3c:a4)
+[08:25:25] ARP restaurado para 192.168.0.41 (5c:60:ba:b1:30:3d)
+[08:25:26] ARP restaurado para 192.168.0.72 (98:ba:5f:91:50:d1)
+[08:25:26] ARP restaurado para 192.168.0.73 (30:68:93:6d:58:fe)
+[08:25:26] ARP restaurado para 192.168.0.74 (30:68:93:6d:53:b4)
+[08:25:27] ARP restaurado para 192.168.0.43 (e4:3a:6e:91:b8:83)
+[08:25:27] ARP restaurado para 192.168.0.134 (ba:f5:e4:5f:9d:9e)
+[08:25:28] ARP restaurado para 192.168.0.44 (e4:3a:6e:91:b9:54)
+[08:25:28] ARP restaurado para 192.168.0.45 (e4:3a:6e:91:b9:fc)
+[08:25:28] ARP restaurado para 192.168.0.46 (5c:60:ba:b1:30:8a)
+[08:25:29] ARP restaurado para 192.168.0.42 (5c:f3:70:dd:09:ed)
+[08:25:29] ARP restaurado para 192.168.0.47 (e4:3a:6e:91:b8:19)
+[08:25:29] ARP restaurado para 192.168.0.8 (38:9a:f6:d3:ef:c7)
+[08:25:30] ARP restaurado para 192.168.0.9 (ac:1e:a9:0a:53:6b)
+[08:25:30] ARP restaurado para 192.168.0.11 (ac:1e:a9:13:f4:27)
+[08:25:30] ARP restaurado para 192.168.0.14 (5c:60:ba:b1:20:ec)
+[08:25:31] ARP restaurado para 192.168.0.15 (5c:60:ba:b1:20:65)
+[08:25:31] ARP restaurado para 192.168.0.49 (14:d4:24:f8:61:2d)
+[08:25:31] ARP restaurado para 192.168.0.7 (10:b6:76:d4:91:6e)
+[08:25:32] ARP restaurado para 192.168.0.10 (10:b6:76:d5:f5:ce)
+[08:25:32] ARP restaurado para 192.168.0.13 (10:b6:76:d5:16:58)
+[08:25:32] ARP restaurado para 192.168.0.30 (10:b6:76:d5:26:e1)
+[08:25:33] ARP restaurado para 192.168.0.32 (10:b6:76:d5:26:cb)
+[08:25:33] ARP restaurado para 192.168.0.34 (38:e3:9f:75:7c:17)
+[08:25:33] ARP restaurado para 192.168.0.35 (10:b6:76:d4:81:d7)
+[08:25:34] ARP restaurado para 192.168.0.36 (10:b6:76:d4:71:85)
+[08:25:34] ARP restaurado para 192.168.0.37 (10:b6:76:d5:26:04)
+[08:25:35] ARP restaurado para 192.168.0.38 (10:b6:76:d4:91:bb)
+[08:25:35] ARP restaurado para 192.168.0.39 (5c:60:ba:b1:30:b6)
+[08:25:35] ARP restaurado para 192.168.0.50 (5c:60:ba:b1:30:21)
+[08:25:36] ARP restaurado para 192.168.0.51 (10:b6:76:d4:71:87)
+[08:25:36] ARP restaurado para 192.168.0.53 (10:b6:76:d5:16:fe)
+[08:25:36] ARP restaurado para 192.168.0.64 (10:b6:76:d4:81:4c)
+[08:25:37] ARP restaurado para 192.168.0.65 (78:45:58:b5:56:99)
+[08:25:37] ARP restaurado para 192.168.0.66 (30:68:93:cc:00:82)
+[08:25:37] ARP restaurado para 192.168.0.67 (e4:3a:6e:91:ba:99)
+[08:25:38] ARP restaurado para 192.168.0.77 (5c:f3:70:dd:08:d4)
+[08:25:38] ARP restaurado para 192.168.0.87 (10:b6:76:d5:16:57)
+[08:25:38] ARP restaurado para 192.168.0.97 (e4:3a:6e:91:b9:4d)
+[08:25:39] ARP restaurado para 192.168.0.129 (d2:49:a3:df:c7:60)
+[08:25:39] ARP restaurado para 192.168.0.157 (5c:f3:70:dd:05:dd)
+[08:25:40] ARP restaurado para 192.168.0.194 (5c:60:ba:b1:20:ff)
+[08:25:40] ARP restaurado para 192.168.0.195 (5c:60:ba:b1:30:00)
+[08:25:40] ARP restaurado para 192.168.0.225 (5c:60:ba:b1:30:ad)
+[08:25:41] ARP restaurado para 192.168.0.160 (c6:23:42:7e:5c:9e)
+[08:25:41] ARP restaurado para 192.168.0.159 (4c:cf:7c:76:37:ec)
+[08:25:42] nenhuma regra VC_* encontrada no firewall
+[08:25:42] roteamento do sistema (IPEnableRouter/RemoteAccess) desligado
+[08:25:42] restauracao concluida, watchdog encerrando
+[18:11:05] watchdog ativo, vigiando pid=19300, estado=D:\venicut 1.0\vc_estado.json
+[18:14:13] pid 19300 sumiu - verificando se precisa restaurar a rede
+[18:14:13] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[08:03:47] watchdog ativo, vigiando pid=27392, estado=D:\venicut 1.0\vc_estado.json
+[08:12:23] pid 27392 sumiu - verificando se precisa restaurar a rede
+[08:12:23] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer
+[08:28:09] watchdog ativo, vigiando pid=17468, estado=D:\venicut 1.0\vc_estado.json
+[08:32:35] pid 17468 sumiu - verificando se precisa restaurar a rede
+[08:32:35] arquivo de estado nao existe (shutdown normal ja rodou e limpou) - nada a fazer

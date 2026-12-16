@@ -1,0 +1,1926 @@
+[18:11:03.995] [inicio] === VeniceCut 5.9.4 ===
+[18:11:03.995] [inicio] python 3.14.3 em win32
+[18:11:03.995] [inicio] admin=True pasta=D:\venicut 1.0
+[18:11:03.995] [inicio] iface=Wi-Fi ip=192.168.100.62 mac=f4:3b:d8:5c:55:e9
+[18:11:03.995] [inicio] gateway=192.168.100.1 gw_mac=84:3c:99:72:c7:8f modo_fwd=auto hotspot=False
+[18:11:03.995] [inicio] arquivo de trace: D:\venicut 1.0\diagnostico_20261215_181103.log
+[18:11:04.171] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 70%
+[18:11:04.218] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:11:04.284] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=False
+[18:11:04.284] [acao] VERSAO 5.9.4 carregada
+[18:11:05.671] [fwd] liga-sistema: forwarding habilitado no kernel
+[18:11:05.671] [acao] Roteamento do Windows ativo.
+[18:11:05.671] [acao] modo transparencia: nomes por SNI/DNS/PTR, quic preservado
+[18:11:06.702] [acao] varrendo 192.168.100.0/24
+[18:11:06.941] [wifi] bandas: ssid_atual=Bar do louro sem banda irma visivel (banda unica ou band-steering)
+[18:11:09.555] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 70%
+[18:11:09.555] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=0 estados={}
+[18:11:14.709] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 78%
+[18:11:14.709] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=0 estados={}
+[18:11:19.887] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 78%
+[18:11:20.036] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.40        96-b0-1b-69-f8-55     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:11:20.183] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[18:11:22.481] [scan] varredura 192.168.100.0/24: 9 resposta(s) [('192.168.100.1', '84:3c:99:72:c7:8f'), ('192.168.100.11', '8c:aa:ce:06:cd:3b'), ('192.168.100.255', 'ff:ff:ff:ff:ff:ff'), ('192.168.100.3', '74:f7:f6:47:75:59'), ('192.168.100.35', 'fa:37:db:16:b4:a6'), ('192.168.100.36', 'c2:d4:13:68:1d:06'), ('192.168.100.40', '96:b0:1b:69:f8:55'), ('192.168.100.42', '46:32:0b:f2:33:cc'), ('192.168.100.62', 'f4:3b:d8:5c:55:e9')]
+[18:11:22.481] [acao] 6 aparelho(s) novo(s)
+[18:11:26.327] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:11:31.572] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 81%
+[18:11:31.572] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:11:36.739] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 81%
+[18:11:36.739] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:11:41.960] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 81%
+[18:11:42.067] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.40        96-b0-1b-69-f8-55     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:11:42.167] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[18:11:46.085] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:11:48.456] [finger] finger 192.168.100.3: vendor=Shanghai Sunmi Technology Co., host= modelo= portas=[]
+[18:11:51.273] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:11:51.273] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:11:56.497] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:11:56.497] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:12:01.616] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:12:01.673] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.40        96-b0-1b-69-f8-55     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:12:01.735] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[18:12:04.047] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:12:09.144] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:12:09.144] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:12:12.101] [finger] finger 192.168.100.11: vendor=Xiaomi Communications Co Ltd host=Android-5 modelo= portas=[]
+[18:12:14.262] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:12:14.262] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:12:15.796] [acao] BLOQUEAR 192.168.100.3 mac=74:f7:f6:47:75:59
+[18:12:15.872] [fw] fw_block 192.168.100.3 dir=in rc=0
+[18:12:15.945] [fw] fw_block 192.168.100.3 dir=out rc=0
+[18:12:15.979] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:15.981] [envio] envio: socket L2 aberto
+[18:12:16.037] [fw] fw_block 192.168.100.3 vizinhos ipv6=[]
+[18:12:16.038] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=02:00:00:00:00:01
+[18:12:16.069] [ipv6] link-local do gateway: fe80::863c:99ff:fe72:c78f
+[18:12:16.126] [ipv6] link-local do gateway: fe80::863c:99ff:fe72:c78f
+[18:12:16.127] [sniff] sniffer: iniciando com filtro ip and (ether dst f4:3b:d8:5c:55:e9 or ether dst 02:00:00:00:00:01)
+[18:12:16.127] [acao] captura ligada.
+[18:12:16.181] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:12:16.393] [fwd] desliga-sistema: forwarding desabilitado e servico parado
+[18:12:16.393] [acao] repasse desligado (corte real)
+[18:12:16.401] [acao] BLOQUEADO 192.168.100.3
+[18:12:16.401] [acao] BLOQUEAR 192.168.100.11 mac=8c:aa:ce:06:cd:3b
+[18:12:16.508] [fw] fw_block 192.168.100.11 dir=in rc=0
+[18:12:16.607] [fw] fw_block 192.168.100.11 dir=out rc=0
+[18:12:16.716] [fw] fw_block 192.168.100.11 vizinhos ipv6=[]
+[18:12:16.717] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=02:00:00:00:00:01
+[18:12:16.725] [acao] BLOQUEADO 192.168.100.11
+[18:12:16.725] [acao] BLOQUEAR 192.168.100.35 mac=fa:37:db:16:b4:a6
+[18:12:16.771] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:16.773] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:16.775] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:16.837] [fw] fw_block 192.168.100.35 dir=in rc=0
+[18:12:16.892] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->71.18.25.233
+[18:12:16.900] [conexao] conexao 192.168.100.35 -> 71.18.25.233 UDP/443
+[18:12:16.903] [conexao] conexao 192.168.100.35 -> 71.18.118.231 UDP/443
+[18:12:16.973] [fw] fw_block 192.168.100.35 dir=out rc=0
+[18:12:17.002] [site] site 192.168.100.35 ad.doubleclick.net  ruido=True
+[18:12:17.002] [conexao] conexao 192.168.100.35 -> google UDP/443
+[18:12:17.010] [site] site 192.168.100.35 google  ruido=False
+[18:12:17.012] [conexao] conexao 192.168.100.36 -> 185.113.31.31 TCP/853
+[18:12:17.014] [conexao] conexao 192.168.100.36 -> 187.126.104.147 UDP/443
+[18:12:17.109] [fw] fw_block 192.168.100.35 vizinhos ipv6=[]
+[18:12:17.110] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=02:00:00:00:00:01
+[18:12:17.121] [acao] BLOQUEADO 192.168.100.35
+[18:12:17.121] [acao] BLOQUEAR 192.168.100.36 mac=c2:d4:13:68:1d:06
+[18:12:17.230] [fw] fw_block 192.168.100.36 dir=in rc=0
+[18:12:17.341] [fw] fw_block 192.168.100.36 dir=out rc=0
+[18:12:17.466] [fw] fw_block 192.168.100.36 vizinhos ipv6=[]
+[18:12:17.467] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=02:00:00:00:00:01
+[18:12:17.477] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:17.479] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:17.483] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:17.485] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:17.549] [acao] BLOQUEADO 192.168.100.36
+[18:12:17.549] [acao] BLOQUEAR 192.168.100.40 mac=96:b0:1b:69:f8:55
+[18:12:17.654] [fw] fw_block 192.168.100.40 dir=in rc=0
+[18:12:17.767] [fw] fw_block 192.168.100.40 dir=out rc=0
+[18:12:17.924] [fw] fw_block 192.168.100.40 vizinhos ipv6=[]
+[18:12:17.925] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=02:00:00:00:00:01
+[18:12:17.936] [acao] BLOQUEADO 192.168.100.40
+[18:12:17.936] [acao] BLOQUEAR 192.168.100.42 mac=46:32:0b:f2:33:cc
+[18:12:18.017] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:12:18.072] [fw] fw_block 192.168.100.42 dir=in rc=0
+[18:12:18.187] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.191] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.193] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.197] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.199] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.201] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.204] [fw] fw_block 192.168.100.42 dir=out rc=0
+[18:12:18.306] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 31.13.91.60->192.168.100.62
+[18:12:18.348] [fw] fw_block 192.168.100.42 vizinhos ipv6=[]
+[18:12:18.349] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=02:00:00:00:00:01
+[18:12:18.366] [acao] BLOQUEADO 192.168.100.42
+[18:12:18.904] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.906] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.909] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.911] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.916] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:18.919] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.201] [acao] ESPiar 192.168.100.3 mac=74:f7:f6:47:75:59
+[18:12:19.202] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.213] [acao] espiando 192.168.100.3
+[18:12:19.214] [acao] ESPiar 192.168.100.11 mac=8c:aa:ce:06:cd:3b
+[18:12:19.216] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.227] [acao] espiando 192.168.100.11
+[18:12:19.227] [acao] ESPiar 192.168.100.35 mac=fa:37:db:16:b4:a6
+[18:12:19.229] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.240] [acao] espiando 192.168.100.35
+[18:12:19.240] [acao] ESPiar 192.168.100.36 mac=c2:d4:13:68:1d:06
+[18:12:19.241] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.255] [acao] espiando 192.168.100.36
+[18:12:19.255] [acao] ESPiar 192.168.100.40 mac=96:b0:1b:69:f8:55
+[18:12:19.256] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.266] [acao] espiando 192.168.100.40
+[18:12:19.266] [acao] ESPiar 192.168.100.42 mac=46:32:0b:f2:33:cc
+[18:12:19.268] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.277] [acao] espiando 192.168.100.42
+[18:12:19.524] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:12:19.624] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.629] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.632] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.635] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.638] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.641] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:19.663] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.40        96-b0-1b-69-f8-55     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:12:19.787] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=True
+[18:12:19.956] [conexao] conexao 192.168.100.11 -> 34.149.73.26 TCP/443
+[18:12:19.966] [conexao] conexao 192.168.100.11 -> 108.139.134.74 TCP/443
+[18:12:20.306] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:12:20.346] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:20.352] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:20.371] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:20.376] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:20.384] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:20.388] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.098] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.100] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.100] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.101] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.102] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.102] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.811] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.813] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.816] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.818] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.820] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:21.821] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.380] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:12:22.526] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.532] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.537] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.539] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.541] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.554] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:22.588] [conexao] conexao 192.168.100.35 -> 23.13.218.43 TCP/443
+[18:12:22.870] [conexao] conexao 192.168.100.35 -> 95.101.183.113 TCP/443
+[18:12:23.264] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:23.269] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:23.275] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:23.290] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:23.294] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:23.302] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:23.435] [conexao] conexao 192.168.100.35 -> google TCP/443
+[18:12:23.745] [site] site 192.168.100.35 encrypted-tbn2.gstatic.com  ruido=True
+[18:12:24.013] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.015] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.016] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.017] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.018] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.019] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.392] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 52.97.116.98->192.168.100.62
+[18:12:24.472] [contador] contadores: pkts=1600 relay=0 veneno_ok=81 sinkhole=29 direto=0 perdidos=0 fila=24 devices=6 estados={192.168.100.3:spy, 192.168.100.11:spy, 192.168.100.35:spy, 192.168.100.36:spy, 192.168.100.40:spy, 192.168.100.42:spy}
+[18:12:24.722] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.723] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.726] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.732] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.735] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.737] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:24.901] [site] site 192.168.100.35 api16-access-wf-sg.pangle.io  ruido=False
+[18:12:25.183] [site] site 192.168.100.35 encrypted-tbn3.gstatic.com  ruido=True
+[18:12:25.193] [site] site 192.168.100.35 encrypted-tbn1.gstatic.com  ruido=True
+[18:12:25.206] [conexao] conexao 192.168.100.42 -> google TCP/443
+[18:12:25.218] [site] site 192.168.100.42 google  ruido=False
+[18:12:25.372] [acao] BLOQUEAR 192.168.100.3 mac=74:f7:f6:47:75:59
+[18:12:25.439] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:25.442] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:25.444] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:25.445] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:25.447] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:25.449] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:25.537] [fw] fw_block 192.168.100.3 dir=in rc=0
+[18:12:25.687] [fw] fw_block 192.168.100.3 dir=out rc=0
+[18:12:25.835] [fw] fw_block 192.168.100.3 vizinhos ipv6=[]
+[18:12:25.837] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=02:00:00:00:00:01
+[18:12:25.847] [acao] BLOQUEADO 192.168.100.3
+[18:12:25.847] [acao] BLOQUEAR 192.168.100.11 mac=8c:aa:ce:06:cd:3b
+[18:12:25.932] [site] site 192.168.100.35 mon16-normal-alisg.tiktokv.com  ruido=False
+[18:12:25.935] [conexao] conexao 192.168.100.35 -> 34.102.215.99 TCP/443
+[18:12:25.989] [fw] fw_block 192.168.100.11 dir=in rc=0
+[18:12:26.151] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.154] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.157] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.158] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.160] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.161] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.187] [fw] fw_block 192.168.100.11 dir=out rc=0
+[18:12:26.381] [fw] fw_block 192.168.100.11 vizinhos ipv6=[]
+[18:12:26.384] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=02:00:00:00:00:01
+[18:12:26.397] [acao] BLOQUEADO 192.168.100.11
+[18:12:26.397] [acao] BLOQUEAR 192.168.100.35 mac=fa:37:db:16:b4:a6
+[18:12:26.410] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 192.168.100.1->192.168.100.62
+[18:12:26.576] [fw] fw_block 192.168.100.35 dir=in rc=0
+[18:12:26.720] [acao] 192.168.100.11 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:26.774] [fw] fw_block 192.168.100.35 dir=out rc=0
+[18:12:26.865] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.870] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.873] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.876] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.877] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.879] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:26.982] [fw] fw_block 192.168.100.35 vizinhos ipv6=[]
+[18:12:26.984] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=02:00:00:00:00:01
+[18:12:26.995] [acao] BLOQUEADO 192.168.100.35
+[18:12:26.995] [acao] BLOQUEAR 192.168.100.36 mac=c2:d4:13:68:1d:06
+[18:12:27.052] [pkt] DROP 192.168.100.35 estado=blocked 172.217.162.6->192.168.100.35
+[18:12:27.112] [acao] 192.168.100.35 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:27.199] [fw] fw_block 192.168.100.36 dir=in rc=0
+[18:12:27.377] [fw] fw_block 192.168.100.36 dir=out rc=0
+[18:12:27.469] [acao] 192.168.100.36 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:27.532] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:12:27.538] [fw] fw_block 192.168.100.36 vizinhos ipv6=[]
+[18:12:27.540] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=02:00:00:00:00:01
+[18:12:27.548] [site] site 192.168.100.42 cloudflare  ruido=False
+[18:12:27.562] [acao] BLOQUEADO 192.168.100.36
+[18:12:27.562] [acao] BLOQUEAR 192.168.100.40 mac=96:b0:1b:69:f8:55
+[18:12:27.582] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:27.585] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:27.588] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:27.592] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:27.595] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:27.598] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:27.716] [fw] fw_block 192.168.100.40 dir=in rc=0
+[18:12:27.878] [fw] fw_block 192.168.100.40 dir=out rc=0
+[18:12:28.052] [fw] fw_block 192.168.100.40 vizinhos ipv6=[]
+[18:12:28.054] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=02:00:00:00:00:01
+[18:12:28.066] [acao] BLOQUEADO 192.168.100.40
+[18:12:28.066] [acao] BLOQUEAR 192.168.100.42 mac=46:32:0b:f2:33:cc
+[18:12:28.145] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->104.21.63.125
+[18:12:28.158] [pkt] DROP 192.168.100.11 estado=blocked 57.144.164.141->192.168.100.11
+[18:12:28.304] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:28.309] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:28.314] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:28.318] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:28.321] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:28.324] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:28.325] [fw] fw_block 192.168.100.42 dir=in rc=0
+[18:12:28.354] [acao] 192.168.100.42 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:28.411] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 52.73.45.44->192.168.100.62
+[18:12:28.487] [fw] fw_block 192.168.100.42 dir=out rc=0
+[18:12:28.720] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->172.217.112.4
+[18:12:28.727] [conexao] conexao 192.168.100.36 -> google TCP/443
+[18:12:28.786] [fw] fw_block 192.168.100.42 vizinhos ipv6=[]
+[18:12:28.789] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=02:00:00:00:00:01
+[18:12:28.838] [site] site 192.168.100.36 google  ruido=False
+[18:12:28.844] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:12:28.871] [acao] BLOQUEADO 192.168.100.42
+[18:12:28.938] [site] site 192.168.100.36 187-126-104-147.user.vtal.net.br  ruido=False
+[18:12:28.939] [conexao] conexao 192.168.100.36 -> 185.113.31.31 TCP/853
+[18:12:28.975] [conexao] conexao 192.168.100.36 -> instagram/facebook TCP/443
+[18:12:29.027] [site] site 192.168.100.36 instagram/facebook  ruido=False
+[18:12:29.035] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.042] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.044] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.047] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.054] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.069] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.490] [pkt] DROP 192.168.100.40 estado=blocked 192.168.100.40->31.13.91.142
+[18:12:29.491] [conexao] conexao 192.168.100.40 -> instagram/facebook TCP/443
+[18:12:29.506] [site] site 192.168.100.40 instagram/facebook  ruido=False
+[18:12:29.732] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->34.102.215.99
+[18:12:29.794] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.800] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.803] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.808] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.811] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.816] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:29.819] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 83%
+[18:12:29.819] [contador] contadores: pkts=3010 relay=0 veneno_ok=139 sinkhole=55 direto=0 perdidos=0 fila=36 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:12:30.187] [conexao] conexao 192.168.100.35 -> 200.149.150.208 TCP/443
+[18:12:30.498] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 52.123.129.14->192.168.100.62
+[18:12:30.520] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:30.522] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:30.524] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:30.526] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:30.528] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:30.530] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.238] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.243] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.250] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.257] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.265] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.272] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.450] [pkt] DROP 192.168.100.36 estado=blocked 172.217.112.4->192.168.100.36
+[18:12:31.460] [conexao] conexao 192.168.100.35 -> 71.18.118.231 UDP/443
+[18:12:31.504] [pkt] DROP 192.168.100.11 estado=blocked 57.144.164.141->192.168.100.11
+[18:12:31.556] [pkt] DROP 192.168.100.3 estado=blocked 52.223.15.179->192.168.100.3
+[18:12:31.570] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->104.21.63.125
+[18:12:31.596] [conexao] conexao 192.168.100.35 -> 71.18.25.233 UDP/443
+[18:12:31.755] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->192.168.100.1
+[18:12:31.949] [pkt] DROP 192.168.100.40 estado=blocked 192.168.100.40->192.168.100.1
+[18:12:31.975] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.978] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.982] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.984] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:31.982] [site] site 192.168.100.40 test-gateway.instagram.com  ruido=False
+[18:12:31.995] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.000] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.067] [conexao] conexao 192.168.100.40 -> 57.144.164.3 TCP/443
+[18:12:32.339] [conexao] conexao 192.168.100.35 -> 34.96.106.127 UDP/443
+[18:12:32.498] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:12:32.708] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.711] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.720] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.725] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.726] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.728] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:32.991] [finger] finger 192.168.100.35: vendor= host=Android-2 modelo= portas=[]
+[18:12:33.434] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:33.436] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:33.437] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:33.439] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:33.440] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:33.442] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:33.543] [site] site 192.168.100.40 g.whatsapp.net  ruido=False
+[18:12:33.599] [conexao] conexao 192.168.100.40 -> 57.144.165.33 TCP/5222
+[18:12:34.144] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.147] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.151] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.153] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.155] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.157] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.206] [pkt] DROP 192.168.100.40 estado=blocked 57.144.164.3->192.168.100.40
+[18:12:34.287] [pkt] DROP 192.168.100.35 estado=blocked 34.102.215.99->192.168.100.35
+[18:12:34.302] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.12
+[18:12:34.304] [conexao] conexao 192.168.100.11 -> 108.139.134.12 TCP/443
+[18:12:34.406] [pkt] DROP 192.168.100.42 estado=blocked 104.18.54.45->192.168.100.42
+[18:12:34.499] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:12:34.860] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.861] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.864] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.867] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.869] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.870] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:34.993] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 83%
+[18:12:34.993] [contador] contadores: pkts=4744 relay=0 veneno_ok=191 sinkhole=107 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:12:35.286] [pkt] DROP 192.168.100.36 estado=blocked 172.217.112.4->192.168.100.36
+[18:12:35.572] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:35.574] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:35.576] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:35.578] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:35.580] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:35.583] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.239] [conexao] conexao 192.168.100.35 -> 99.215.102.34.bc.googleusercontent.com TCP/443
+[18:12:36.258] [site] site 192.168.100.35 99.215.102.34.bc.googleusercontent.com  ruido=False
+[18:12:36.272] [conexao] conexao 192.168.100.35 -> ad.doubleclick.net TCP/443
+[18:12:36.281] [site] site 192.168.100.35 ad.doubleclick.net  ruido=False
+[18:12:36.285] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.287] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.289] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.290] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.292] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.294] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:36.338] [pkt] DROP 192.168.100.11 estado=blocked 57.144.164.141->192.168.100.11
+[18:12:36.344] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->172.217.162.6
+[18:12:36.344] [conexao] conexao 192.168.100.42 -> 57.145.30.3 TCP/443
+[18:12:36.378] [pkt] DROP 192.168.100.40 estado=blocked 108.139.113.51->192.168.100.40
+[18:12:36.387] [acao] 192.168.100.11 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:36.666] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 74.151.238.138->192.168.100.62
+[18:12:36.778] [pkt] DROP 192.168.100.42 estado=blocked 104.21.63.125->192.168.100.42
+[18:12:36.986] [acao] 192.168.100.35 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:36.998] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.001] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.002] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.005] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.006] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.008] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.205] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:12:37.542] [acao] 192.168.100.36 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:37.710] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.711] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.712] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.715] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.717] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:37.718] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.057] [acao] 192.168.100.40 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:38.420] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.422] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.424] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.425] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.428] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.434] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:38.429] [pkt] DROP 192.168.100.40 estado=blocked 192.168.100.1->192.168.100.40
+[18:12:38.537] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->71.18.118.231
+[18:12:38.798] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 31.13.91.60->192.168.100.62
+[18:12:38.804] [acao] 192.168.100.42 aceitou o veneno (trafego sendo roteado por voce).
+[18:12:39.136] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.137] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.138] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.139] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.140] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.141] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.162] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->104.21.63.125
+[18:12:39.164] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:12:39.237] [conexao] conexao 192.168.100.35 -> google TCP/443
+[18:12:39.244] [site] site 192.168.100.35 google  ruido=False
+[18:12:39.708] [conexao] conexao 192.168.100.40 -> instagram/facebook TCP/443
+[18:12:39.814] [conexao] conexao 192.168.100.35 -> 200.149.150.202 TCP/443
+[18:12:39.843] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.845] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.847] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.850] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.853] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:39.856] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.184] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 83%
+[18:12:40.232] [conexao] conexao 192.168.100.35 -> 23.13.218.22 TCP/443
+[18:12:40.233] [conexao] conexao 192.168.100.35 -> a23-13-218-43.deploy.static.akamaitechnologies.com TCP/443
+[18:12:40.255] [site] site 192.168.100.35 a23-13-218-43.deploy.static.akamaitechnologies.com  ruido=False
+[18:12:40.255] [conexao] conexao 192.168.100.35 -> a95-101-183-113.deploy.static.akamaitechnologies.com TCP/443
+[18:12:40.263] [site] site 192.168.100.35 a95-101-183-113.deploy.static.akamaitechnologies.com  ruido=False
+[18:12:40.264] [conexao] conexao 192.168.100.35 -> 71.18.42.237 TCP/443
+[18:12:40.266] [conexao] conexao 192.168.100.35 -> 8.233.134.81 TCP/443
+[18:12:40.269] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.40        96-b0-1b-69-f8-55     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:12:40.293] [site] site 192.168.100.35 jsb31-normal-alisg.tiktokv.com  ruido=False
+[18:12:40.352] [conexao] conexao 192.168.100.42 -> google TCP/443
+[18:12:40.362] [site] site 192.168.100.42 google  ruido=False
+[18:12:40.370] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=True
+[18:12:40.391] [conexao] conexao 192.168.100.42 -> 47.241.179.111 TCP/5222
+[18:12:40.560] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.564] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.567] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.570] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.574] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.578] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:40.813] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 192.168.100.1->192.168.100.62
+[18:12:40.823] [pkt] DROP 192.168.100.40 estado=blocked 31.13.91.142->192.168.100.40
+[18:12:41.067] [pkt] DROP 192.168.100.35 estado=blocked 200.149.150.202->192.168.100.35
+[18:12:41.079] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.86
+[18:12:41.083] [conexao] conexao 192.168.100.11 -> 108.139.134.86 TCP/443
+[18:12:41.283] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:41.285] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:41.287] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:41.288] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:41.290] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:41.291] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:41.659] [pkt] DROP 192.168.100.42 estado=blocked 47.241.179.111->192.168.100.42
+[18:12:41.993] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.001] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.007] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.008] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.010] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.011] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.496] [conexao] conexao 192.168.100.35 -> 71.18.118.231 TCP/443
+[18:12:42.717] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.718] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.719] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.723] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.725] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.727] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:42.760] [pkt] DROP 192.168.100.36 estado=blocked 31.13.91.21->192.168.100.36
+[18:12:42.765] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:12:42.766] [conexao] conexao 192.168.100.36 -> google TCP/443
+[18:12:42.910] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 34.233.49.149->192.168.100.62
+[18:12:43.258] [contador] contadores: pkts=6971 relay=0 veneno_ok=338 sinkhole=254 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:12:43.432] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:43.434] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:43.435] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:43.436] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:43.437] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:43.438] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:43.485] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->200.149.150.202
+[18:12:43.491] [conexao] conexao 192.168.100.36 -> 185.113.31.31 TCP/853
+[18:12:43.505] [pkt] DROP 192.168.100.40 estado=blocked 108.139.113.51->192.168.100.40
+[18:12:43.535] [site] site 192.168.100.35 encrypted-tbn3.gstatic.com  ruido=True
+[18:12:43.542] [site] site 192.168.100.35 encrypted-tbn1.gstatic.com  ruido=True
+[18:12:43.663] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->57.145.30.3
+[18:12:44.140] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.141] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.142] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.143] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.144] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.145] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.513] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.86
+[18:12:44.548] [conexao] conexao 192.168.100.40 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:12:44.556] [site] site 192.168.100.40 edge-dgw-mini-shv-02-for2.facebook.com  ruido=False
+[18:12:44.624] [conexao] conexao 192.168.100.36 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:12:44.633] [site] site 192.168.100.36 edge-dgw-mini-shv-02-for2.facebook.com  ruido=False
+[18:12:44.721] [conexao] conexao 192.168.100.11 -> 26.73.149.34.bc.googleusercontent.com TCP/443
+[18:12:44.728] [site] site 192.168.100.11 26.73.149.34.bc.googleusercontent.com  ruido=False
+[18:12:44.784] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->57.145.30.144
+[18:12:44.786] [conexao] conexao 192.168.100.36 -> 57.145.30.144 TCP/443
+[18:12:44.847] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.849] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.850] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.851] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.852] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.853] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:44.866] [site] site 192.168.100.40 chat-e2ee-mini.facebook.com  ruido=True
+[18:12:44.866] [conexao] conexao 192.168.100.11 -> server-108-139-134-12.for50.r.cloudfront.net TCP/443
+[18:12:44.873] [site] site 192.168.100.11 server-108-139-134-12.for50.r.cloudfront.net  ruido=False
+[18:12:44.879] [site] site 192.168.100.40 g.alicdn.com  ruido=False
+[18:12:44.888] [site] site 192.168.100.40 www.googleapis.cn  ruido=True
+[18:12:44.896] [site] site 192.168.100.40 connectivitycheck.unisoc.com  ruido=True
+[18:12:44.904] [site] site 192.168.100.40 connectivitycheck.gstatic.com  ruido=True
+[18:12:45.080] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:12:45.344] [conexao] conexao 192.168.100.11 -> 57.144.164.5 TCP/443
+[18:12:45.554] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:45.556] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:45.558] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:45.559] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:45.560] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:45.565] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:45.711] [pkt] DROP 192.168.100.40 estado=blocked 192.168.100.1->192.168.100.40
+[18:12:45.713] [pkt] DROP 192.168.100.35 estado=blocked 71.18.42.237->192.168.100.35
+[18:12:45.753] [site] site 192.168.100.35 rr6---sn-uxaxh5g-8pme.googlevideo.com  ruido=True
+[18:12:46.034] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->104.21.63.125
+[18:12:46.269] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.270] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.271] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.272] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.273] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.274] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.789] [site] site 192.168.100.35 encrypted-tbn2.gstatic.com  ruido=True
+[18:12:46.975] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.977] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.978] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.981] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.984] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:46.985] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.141] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 23.10.49.105->192.168.100.62
+[18:12:47.193] [site] site 192.168.100.35 connectivitycheck.gstatic.com  ruido=True
+[18:12:47.202] [site] site 192.168.100.35 www.googleapis.cn  ruido=True
+[18:12:47.223] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->185.113.31.31
+[18:12:47.687] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.688] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.690] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.691] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.692] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.693] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:47.790] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->23.13.218.43
+[18:12:47.858] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->34.149.73.26
+[18:12:47.906] [pkt] DROP 192.168.100.40 estado=blocked 31.13.91.142->192.168.100.40
+[18:12:48.372] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 83%
+[18:12:48.372] [contador] contadores: pkts=8707 relay=0 veneno_ok=513 sinkhole=429 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:12:48.395] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:48.397] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:48.400] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:48.401] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:48.403] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:48.404] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.106] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.108] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.109] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.109] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.110] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.111] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.387] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 52.123.244.152->192.168.100.62
+[18:12:49.391] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->57.145.30.144
+[18:12:49.465] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->47.241.179.111
+[18:12:49.524] [conexao] conexao 192.168.100.40 -> 57.144.164.141 TCP/443
+[18:12:49.764] [acao] DESBLOQUEAR 192.168.100.3
+[18:12:49.813] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.815] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.818] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.819] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.820] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:49.821] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.002] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:12:50.018] [site] site 192.168.100.42 cloudflare  ruido=False
+[18:12:50.071] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->71.18.25.233
+[18:12:50.106] [pkt] DROP 192.168.100.40 estado=blocked 192.168.100.40->192.168.100.1
+[18:12:50.107] [conexao] conexao 192.168.100.35 -> 200.149.150.201 TCP/443
+[18:12:50.116] [site] site 192.168.100.40 test-gateway.instagram.com  ruido=False
+[18:12:50.188] [site] site 192.168.100.35 play.googleapis.com  ruido=True
+[18:12:50.189] [conexao] conexao 192.168.100.42 -> 57.145.30.3 TCP/443
+[18:12:50.191] [conexao] conexao 192.168.100.35 -> 200.149.119.17 TCP/443
+[18:12:50.504] [conexao] conexao 192.168.100.35 -> a23-13-218-43.deploy.static.akamaitechnologies.com TCP/443
+[18:12:50.524] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.525] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.528] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.532] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.536] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.538] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.901] [fw] fw_unblock 192.168.100.3 regras removidas
+[18:12:50.902] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:50.921] [acao] 192.168.100.3 desbloqueado
+[18:12:50.921] [acao] DESBLOQUEAR 192.168.100.11
+[18:12:51.242] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.244] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.245] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.248] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.252] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.254] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.398] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 23.10.49.105->192.168.100.62
+[18:12:51.643] [pkt] DROP 192.168.100.42 estado=blocked 47.241.179.111->192.168.100.42
+[18:12:51.882] [conexao] conexao 192.168.100.35 -> a95-101-183-113.deploy.static.akamaitechnologies.com TCP/443
+[18:12:51.956] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.957] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.958] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.960] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.979] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:51.987] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.057] [fw] fw_unblock 192.168.100.11 regras removidas
+[18:12:52.060] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.089] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->192.168.100.62
+[18:12:52.113] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->192.168.100.1
+[18:12:52.120] [acao] 192.168.100.11 desbloqueado
+[18:12:52.122] [acao] DESBLOQUEAR 192.168.100.35
+[18:12:52.143] [pkt] DROP 192.168.100.40 estado=blocked 192.168.100.40->57.144.164.141
+[18:12:52.217] [conexao] conexao 192.168.100.11 -> server-108-139-134-86.for50.r.cloudfront.net TCP/443
+[18:12:52.227] [site] site 192.168.100.11 server-108-139-134-86.for50.r.cloudfront.net  ruido=False
+[18:12:52.244] [conexao] conexao 192.168.100.35 -> ad.doubleclick.net TCP/443
+[18:12:52.255] [site] site 192.168.100.35 ad.doubleclick.net  ruido=False
+[18:12:52.354] [conexao] conexao 192.168.100.42 -> 47.241.179.111 TCP/5222
+[18:12:52.359] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:12:52.614] [site] site 192.168.100.36 _device-info._tcp.local  ruido=False
+[18:12:52.674] [finger] finger 192.168.100.36: vendor= host= modelo= portas=[]
+[18:12:52.697] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.698] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.699] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.706] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.709] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:52.710] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.068] [conexao] conexao 192.168.100.35 -> 71.18.118.231 TCP/443
+[18:12:53.408] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 23.10.49.105->192.168.100.62
+[18:12:53.413] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.419] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.420] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.422] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.424] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.426] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.438] [fw] fw_unblock 192.168.100.35 regras removidas
+[18:12:53.439] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:53.470] [acao] 192.168.100.35 desbloqueado
+[18:12:53.471] [acao] DESBLOQUEAR 192.168.100.36
+[18:12:53.546] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:12:53.546] [contador] contadores: pkts=10456 relay=0 veneno_ok=615 sinkhole=518 direto=0 perdidos=0 fila=4 devices=6 estados={192.168.100.3:spy, 192.168.100.11:spy, 192.168.100.35:spy, 192.168.100.36:spy, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:12:54.072] [conexao] conexao 192.168.100.35 -> 71.18.42.237 TCP/443
+[18:12:54.128] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.129] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.130] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.131] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.136] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.137] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.167] [pkt] DROP 192.168.100.40 estado=blocked 31.13.91.142->192.168.100.40
+[18:12:54.658] [fw] fw_unblock 192.168.100.36 regras removidas
+[18:12:54.659] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.683] [acao] 192.168.100.36 desbloqueado
+[18:12:54.683] [acao] DESBLOQUEAR 192.168.100.40
+[18:12:54.841] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.842] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.843] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.845] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.846] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:54.847] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.261] [pkt] DROP 192.168.100.42 estado=blocked 185.113.31.31->192.168.100.42
+[18:12:55.409] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 108.139.163.17->192.168.100.62
+[18:12:55.550] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.551] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.552] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.553] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.553] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.554] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.709] [fw] fw_unblock 192.168.100.40 regras removidas
+[18:12:55.709] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:55.741] [acao] 192.168.100.40 desbloqueado
+[18:12:55.742] [acao] DESBLOQUEAR 192.168.100.42
+[18:12:55.999] [conexao] conexao 192.168.100.36 -> 185.113.31.31 TCP/853
+[18:12:56.076] [conexao] conexao 192.168.100.40 -> instagram/facebook TCP/443
+[18:12:56.119] [site] site 192.168.100.40 instagram/facebook  ruido=False
+[18:12:56.122] [conexao] conexao 192.168.100.36 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:12:56.257] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.276] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.278] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.281] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.284] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.287] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.332] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:12:56.408] [site] site 192.168.100.36 187-126-104-147.user.vtal.net.br  ruido=False
+[18:12:56.653] [conexao] conexao 192.168.100.42 -> 47.241.218.182 TCP/5222
+[18:12:56.997] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:56.999] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.001] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.002] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.003] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.004] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.039] [site] site 192.168.100.35 youtubei.googleapis.com  ruido=True
+[18:12:57.041] [conexao] conexao 192.168.100.35 -> a23-13-218-22.deploy.static.akamaitechnologies.com TCP/443
+[18:12:57.052] [site] site 192.168.100.35 a23-13-218-22.deploy.static.akamaitechnologies.com  ruido=False
+[18:12:57.374] [fw] fw_unblock 192.168.100.42 regras removidas
+[18:12:57.376] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.556] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 192.168.100.69->57.145.7.32
+[18:12:57.707] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.709] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.711] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.713] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.714] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.717] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:57.728] [conexao] conexao 192.168.100.11 -> 71.18.118.231 TCP/443
+[18:12:57.883] [conexao] conexao 192.168.100.42 -> 185.113.31.31 TCP/853
+[18:12:58.162] [conexao] conexao 192.168.100.35 -> 81.134.233.8.bc.googleusercontent.com TCP/443
+[18:12:58.183] [site] site 192.168.100.35 81.134.233.8.bc.googleusercontent.com  ruido=False
+[18:12:58.419] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:58.421] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:58.422] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:58.423] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:58.424] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:58.425] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:58.680] [fwd] liga-sistema: RemoteAccess nao subiu
+[18:12:58.680] [acao] repasse religado
+[18:12:58.704] [acao] 192.168.100.42 desbloqueado
+[18:12:58.743] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 85%
+[18:12:58.852] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.40        96-b0-1b-69-f8-55     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:12:58.939] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=False
+[18:12:59.126] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.128] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.130] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.131] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.132] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.135] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.204] [conexao] conexao 192.168.100.11 -> 108.139.134.96 TCP/443
+[18:12:59.573] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 23.10.49.105->192.168.100.62
+[18:12:59.751] [conexao] conexao 192.168.100.11 -> 8.219.126.82 TCP/443
+[18:12:59.837] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.839] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.840] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.841] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.842] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.843] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:12:59.912] [conexao] conexao 192.168.100.35 -> 200.149.150.200 TCP/443
+[18:12:59.948] [conexao] conexao 192.168.100.11 -> 8.219.255.3 TCP/443
+[18:13:00.213] [conexao] conexao 192.168.100.11 -> 8.222.217.17 TCP/443
+[18:13:00.524] [conexao] conexao 192.168.100.11 -> 8.219.87.16 TCP/443
+[18:13:00.545] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:00.546] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:00.547] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:00.548] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:00.549] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:00.552] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.253] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.255] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.257] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.260] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.262] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.262] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.273] [conexao] conexao 192.168.100.11 -> 8.219.185.93 TCP/443
+[18:13:01.577] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:13:01.802] [contador] contadores: pkts=13305 relay=0 veneno_ok=756 sinkhole=524 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:spy, 192.168.100.35:spy, 192.168.100.36:spy, 192.168.100.40:spy, 192.168.100.42:spy}
+[18:13:01.967] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.968] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.969] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.969] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:01.970] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:02.042] [fw] fw_forte 192.168.100.3 ligar=False
+[18:13:02.042] [veneno] restaurando 192.168.100.3 mac=74:f7:f6:47:75:59 (6x)
+[18:13:02.296] [acao] 192.168.100.3 liberado
+[18:13:02.674] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:02.677] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:02.679] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:02.681] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:02.701] [fw] fw_forte 192.168.100.11 ligar=False
+[18:13:02.701] [veneno] restaurando 192.168.100.11 mac=8c:aa:ce:06:cd:3b (6x)
+[18:13:02.765] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:13:02.978] [acao] 192.168.100.11 liberado
+[18:13:03.154] [conexao] conexao 192.168.100.42 -> 47.241.179.111 TCP/5222
+[18:13:03.164] [conexao] conexao 192.168.100.40 -> 108.139.113.51 TCP/443
+[18:13:03.250] [site] site 192.168.100.35 www.googleapis.cn  ruido=True
+[18:13:03.261] [site] site 192.168.100.35 connectivitycheck.gstatic.com  ruido=True
+[18:13:03.271] [site] site 192.168.100.35 encrypted-tbn3.gstatic.com  ruido=True
+[18:13:03.279] [site] site 192.168.100.35 encrypted-tbn1.gstatic.com  ruido=True
+[18:13:03.280] [conexao] conexao 192.168.100.11 -> 200.149.150.209 TCP/443
+[18:13:03.370] [fw] fw_forte 192.168.100.35 ligar=False
+[18:13:03.370] [veneno] restaurando 192.168.100.35 mac=fa:37:db:16:b4:a6 (6x)
+[18:13:03.383] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:03.385] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:03.386] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:03.638] [acao] 192.168.100.35 liberado
+[18:13:03.662] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 160.79.104.10->192.168.100.62
+[18:13:03.779] [conexao] conexao 192.168.100.40 -> edge-star-shv-02-for2.facebook.com TCP/443
+[18:13:03.803] [site] site 192.168.100.40 edge-star-shv-02-for2.facebook.com  ruido=False
+[18:13:03.810] [conexao] conexao 192.168.100.35 -> a95-101-183-113.deploy.static.akamaitechnologies.com TCP/443
+[18:13:03.819] [site] site 192.168.100.35 a95-101-183-113.deploy.static.akamaitechnologies.com  ruido=False
+[18:13:03.977] [site] site 192.168.100.35 rr6---sn-uxaxh5g-8pme.googlevideo.com  ruido=True
+[18:13:03.978] [fw] fw_forte 192.168.100.36 ligar=False
+[18:13:03.978] [veneno] restaurando 192.168.100.36 mac=c2:d4:13:68:1d:06 (6x)
+[18:13:04.087] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:04.088] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:04.240] [acao] 192.168.100.36 liberado
+[18:13:04.574] [fw] fw_forte 192.168.100.40 ligar=False
+[18:13:04.574] [veneno] restaurando 192.168.100.40 mac=96:b0:1b:69:f8:55 (6x)
+[18:13:04.665] [conexao] conexao 192.168.100.42 -> 161.117.251.225 TCP/5222
+[18:13:04.789] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:04.842] [acao] 192.168.100.40 liberado
+[18:13:04.855] [conexao] conexao 192.168.100.35 -> ad.doubleclick.net UDP/443
+[18:13:04.863] [site] site 192.168.100.35 encrypted-tbn2.gstatic.com  ruido=True
+[18:13:04.863] [conexao] conexao 192.168.100.36 -> instagram/facebook UDP/443
+[18:13:04.872] [site] site 192.168.100.36 instagram/facebook  ruido=False
+[18:13:05.108] [fw] fw_forte 192.168.100.42 ligar=False
+[18:13:05.108] [veneno] restaurando 192.168.100.42 mac=46:32:0b:f2:33:cc (6x)
+[18:13:05.379] [acao] 192.168.100.42 liberado
+[18:13:05.379] [acao] captura desligada.
+[18:13:05.422] [conexao] conexao 192.168.100.35 -> 71.18.118.231 TCP/443
+[18:13:05.422] [sniff] sniffer: laco encerrado normalmente
+[18:13:06.892] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 70%
+[18:13:06.892] [contador] contadores: pkts=14580 relay=0 veneno_ok=841 sinkhole=524 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:13:11.995] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:13:11.995] [contador] contadores: pkts=14580 relay=0 veneno_ok=841 sinkhole=524 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:ok, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:13:17.178] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:13:17.273] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:13:17.364] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=False
+[18:13:19.297] [finger] finger 192.168.100.40: vendor= host= modelo= portas=[]
+[18:13:19.958] [acao] BLOQUEAR 192.168.100.3 mac=74:f7:f6:47:75:59
+[18:13:20.054] [fw] fw_block 192.168.100.3 dir=in rc=0
+[18:13:20.150] [fw] fw_block 192.168.100.3 dir=out rc=0
+[18:13:20.156] [contador] contadores: pkts=14580 relay=0 veneno_ok=841 sinkhole=524 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:ok, 192.168.100.35:ok, 192.168.100.36:ok, 192.168.100.40:ok, 192.168.100.42:ok}
+[18:13:20.198] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:20.254] [fw] fw_block 192.168.100.3 vizinhos ipv6=[]
+[18:13:20.256] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=02:00:00:00:00:01
+[18:13:20.257] [sniff] sniffer: iniciando com filtro ip and (ether dst f4:3b:d8:5c:55:e9 or ether dst 02:00:00:00:00:01)
+[18:13:20.258] [acao] captura ligada.
+[18:13:20.454] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:20.536] [fwd] desliga-sistema: forwarding desabilitado e servico parado
+[18:13:20.536] [acao] repasse desligado (corte real)
+[18:13:20.562] [acao] BLOQUEADO 192.168.100.3
+[18:13:20.562] [acao] BLOQUEAR 192.168.100.11 mac=8c:aa:ce:06:cd:3b
+[18:13:20.646] [conexao] conexao 192.168.100.35 -> a23-13-218-43.deploy.static.akamaitechnologies.com TCP/443
+[18:13:20.655] [site] site 192.168.100.35 a23-13-218-43.deploy.static.akamaitechnologies.com  ruido=False
+[18:13:20.678] [fw] fw_block 192.168.100.11 dir=in rc=0
+[18:13:20.791] [fw] fw_block 192.168.100.11 dir=out rc=0
+[18:13:20.907] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:20.907] [conexao] conexao 192.168.100.35 -> ad.doubleclick.net TCP/443
+[18:13:20.913] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:20.928] [fw] fw_block 192.168.100.11 vizinhos ipv6=[]
+[18:13:20.930] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=02:00:00:00:00:01
+[18:13:20.932] [site] site 192.168.100.35 ad.doubleclick.net  ruido=False
+[18:13:20.933] [conexao] conexao 192.168.100.42 -> 47.241.30.51 TCP/5222
+[18:13:20.961] [acao] BLOQUEADO 192.168.100.11
+[18:13:20.961] [acao] BLOQUEAR 192.168.100.35 mac=fa:37:db:16:b4:a6
+[18:13:21.089] [fw] fw_block 192.168.100.35 dir=in rc=0
+[18:13:21.231] [fw] fw_block 192.168.100.35 dir=out rc=0
+[18:13:21.295] [conexao] conexao 192.168.100.36 -> 185.113.31.31 TCP/853
+[18:13:21.296] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:13:21.340] [site] site 192.168.100.36 187-126-104-147.user.vtal.net.br  ruido=False
+[18:13:21.344] [conexao] conexao 192.168.100.42 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:13:21.360] [site] site 192.168.100.42 edge-dgw-mini-shv-02-for2.facebook.com  ruido=False
+[18:13:21.363] [fw] fw_block 192.168.100.35 vizinhos ipv6=[]
+[18:13:21.364] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=02:00:00:00:00:01
+[18:13:21.395] [acao] BLOQUEADO 192.168.100.35
+[18:13:21.395] [acao] BLOQUEAR 192.168.100.36 mac=c2:d4:13:68:1d:06
+[18:13:21.402] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:21.408] [conexao] conexao 192.168.100.36 -> 57.145.30.144 TCP/443
+[18:13:21.536] [fw] fw_block 192.168.100.36 dir=in rc=0
+[18:13:21.624] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:21.626] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:21.627] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:21.628] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:21.656] [fw] fw_block 192.168.100.36 dir=out rc=0
+[18:13:21.784] [fw] fw_block 192.168.100.36 vizinhos ipv6=[]
+[18:13:21.786] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=02:00:00:00:00:01
+[18:13:21.819] [acao] BLOQUEADO 192.168.100.36
+[18:13:21.819] [acao] BLOQUEAR 192.168.100.40 mac=96:b0:1b:69:f8:55
+[18:13:21.962] [fw] fw_block 192.168.100.40 dir=in rc=0
+[18:13:22.086] [fw] fw_block 192.168.100.40 dir=out rc=0
+[18:13:22.289] [fw] fw_block 192.168.100.40 vizinhos ipv6=[]
+[18:13:22.291] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=02:00:00:00:00:01
+[18:13:22.342] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:22.343] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:22.349] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:22.351] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:22.353] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:22.358] [acao] BLOQUEADO 192.168.100.40
+[18:13:22.358] [acao] BLOQUEAR 192.168.100.42 mac=46:32:0b:f2:33:cc
+[18:13:22.450] [fw] fw_block 192.168.100.42 dir=in rc=0
+[18:13:22.455] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 2.20.129.44->192.168.100.62
+[18:13:22.561] [fw] fw_block 192.168.100.42 dir=out rc=0
+[18:13:22.679] [fw] fw_block 192.168.100.42 vizinhos ipv6=[]
+[18:13:22.681] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=02:00:00:00:00:01
+[18:13:22.704] [acao] BLOQUEADO 192.168.100.42
+[18:13:23.058] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.060] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.061] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.063] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.064] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.066] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.770] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.771] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.772] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.774] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.775] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.778] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:23.854] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->8.219.228.198
+[18:13:23.859] [conexao] conexao 192.168.100.11 -> 8.219.228.198 TCP/443
+[18:13:23.865] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:24.484] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:24.486] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:24.488] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:24.489] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:24.490] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:24.490] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:24.644] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:25.046] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->185.113.31.31
+[18:13:25.047] [conexao] conexao 192.168.100.42 -> 185.113.31.31 TCP/853
+[18:13:25.064] [conexao] conexao 192.168.100.36 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:13:25.081] [site] site 192.168.100.36 edge-dgw-mini-shv-02-for2.facebook.com  ruido=False
+[18:13:25.192] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.193] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.197] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.199] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.203] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.205] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.265] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 83%
+[18:13:25.265] [contador] contadores: pkts=17423 relay=0 veneno_ok=876 sinkhole=545 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:13:25.907] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.908] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.909] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.909] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.910] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:25.911] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.263] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:26.424] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->172.217.162.6
+[18:13:26.612] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.613] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.614] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.615] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.615] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.617] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:26.713] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:27.227] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->57.144.164.141
+[18:13:27.228] [conexao] conexao 192.168.100.11 -> edge-star-shv-02-for2.facebook.com UDP/443
+[18:13:27.229] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->104.21.63.125
+[18:13:27.245] [site] site 192.168.100.11 edge-star-shv-02-for2.facebook.com  ruido=False
+[18:13:27.246] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:13:27.252] [site] site 192.168.100.42 cloudflare  ruido=False
+[18:13:27.320] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:27.321] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:27.322] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:27.322] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:27.323] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:27.324] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.029] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.031] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.033] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.037] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.038] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.039] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.167] [conexao] conexao 192.168.100.42 -> 47.241.179.111 TCP/5222
+[18:13:28.464] [conexao] conexao 192.168.100.11 -> 26.73.149.34.bc.googleusercontent.com TCP/443
+[18:13:28.473] [site] site 192.168.100.11 26.73.149.34.bc.googleusercontent.com  ruido=False
+[18:13:28.696] [conexao] conexao 192.168.100.11 -> edge-sonar-mini-shv-02-for2.fbcdn.net UDP/443
+[18:13:28.713] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:28.716] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:28.721] [site] site 192.168.100.11 edge-sonar-mini-shv-02-for2.fbcdn.net  ruido=False
+[18:13:28.743] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.746] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.747] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.749] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.752] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.761] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:28.763] [conexao] conexao 192.168.100.42 -> 161.117.238.89 TCP/443
+[18:13:28.764] [conexao] conexao 192.168.100.36 -> 57.144.164.145 TCP/443
+[18:13:29.293] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->34.149.73.26
+[18:13:29.465] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:29.468] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:29.470] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:29.471] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:29.472] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:29.473] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:29.485] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->161.117.238.89
+[18:13:29.487] [conexao] conexao 192.168.100.11 -> 8.219.232.67 TCP/443
+[18:13:29.794] [conexao] conexao 192.168.100.11 -> server-108-139-134-86.for50.r.cloudfront.net TCP/443
+[18:13:29.802] [site] site 192.168.100.11 server-108-139-134-86.for50.r.cloudfront.net  ruido=False
+[18:13:29.833] [conexao] conexao 192.168.100.36 -> 57.144.164.8 TCP/80
+[18:13:30.175] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.176] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.177] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.178] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.179] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.181] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.363] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->71.18.118.231
+[18:13:30.364] [conexao] conexao 192.168.100.35 -> 71.18.118.231 TCP/443
+[18:13:30.410] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 83%
+[18:13:30.410] [contador] contadores: pkts=19832 relay=0 veneno_ok=947 sinkhole=616 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:13:30.760] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:30.837] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:30.882] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.885] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.887] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.888] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.888] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.889] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:30.933] [acao] 192.168.100.11 aceitou o veneno (trafego sendo roteado por voce).
+[18:13:31.257] [site] site 192.168.100.36 www.google.com  ruido=False
+[18:13:31.263] [site] site 192.168.100.36 connectivitycheck.gstatic.com  ruido=True
+[18:13:31.263] [conexao] conexao 192.168.100.42 -> 57.145.30.3 TCP/443
+[18:13:31.486] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->161.117.238.89
+[18:13:31.555] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->57.144.164.5
+[18:13:31.591] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:31.592] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:31.593] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:31.594] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:31.595] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:31.595] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:31.791] [acao] 192.168.100.36 aceitou o veneno (trafego sendo roteado por voce).
+[18:13:32.231] [conexao] conexao 192.168.100.36 -> 57.144.164.128 TCP/443
+[18:13:32.297] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:32.298] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:32.298] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:32.299] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:32.302] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:32.304] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:32.313] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:13:32.481] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->71.18.118.231
+[18:13:32.686] [acao] 192.168.100.42 aceitou o veneno (trafego sendo roteado por voce).
+[18:13:32.778] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:33.005] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.006] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.007] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.008] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.008] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.009] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.646] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->57.144.164.5
+[18:13:33.710] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.711] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.712] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.713] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.714] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:33.715] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.406] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->104.21.63.125
+[18:13:34.416] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.418] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.420] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.421] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.422] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.423] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:34.529] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->71.18.42.237
+[18:13:34.530] [conexao] conexao 192.168.100.35 -> 71.18.42.237 TCP/443
+[18:13:34.804] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:35.124] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.125] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.126] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.127] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.127] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.128] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.345] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->57.144.164.8
+[18:13:35.509] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:13:35.558] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:13:35.614] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=True
+[18:13:35.835] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.839] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.840] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.841] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.843] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:35.844] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.356] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.86
+[18:13:36.546] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.548] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.549] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.551] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.564] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.565] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:36.587] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->172.217.162.6
+[18:13:36.588] [conexao] conexao 192.168.100.35 -> ad.doubleclick.net TCP/443
+[18:13:36.595] [site] site 192.168.100.35 ad.doubleclick.net  ruido=False
+[18:13:36.614] [conexao] conexao 192.168.100.11 -> 8.222.140.172 TCP/443
+[18:13:36.853] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:37.124] [conexao] conexao 192.168.100.11 -> server-108-139-134-12.for50.r.cloudfront.net TCP/443
+[18:13:37.141] [site] site 192.168.100.11 server-108-139-134-12.for50.r.cloudfront.net  ruido=False
+[18:13:37.268] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.270] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.272] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.273] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.274] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.276] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.837] [contador] contadores: pkts=23499 relay=0 veneno_ok=1006 sinkhole=675 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:13:37.978] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.979] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.980] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.981] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.982] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:37.983] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.395] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->8.222.140.172
+[18:13:38.415] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->161.117.251.70
+[18:13:38.421] [conexao] conexao 192.168.100.42 -> 161.117.251.70 TCP/443
+[18:13:38.509] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:38.511] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:13:38.511] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:13:38.685] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.686] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.687] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.688] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.689] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.689] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:38.855] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:38.862] [conexao] conexao 192.168.100.36 -> edge-dgw-shv-02-for2.facebook.com TCP/443
+[18:13:38.880] [site] site 192.168.100.36 edge-dgw-shv-02-for2.facebook.com  ruido=False
+[18:13:38.907] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->34.102.215.99
+[18:13:38.909] [conexao] conexao 192.168.100.35 -> 99.215.102.34.bc.googleusercontent.com TCP/443
+[18:13:38.929] [site] site 192.168.100.35 99.215.102.34.bc.googleusercontent.com  ruido=False
+[18:13:39.391] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:39.391] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:39.392] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:39.393] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:39.394] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:39.394] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.096] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.097] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.098] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.099] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.141] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.142] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.143] [finger] finger 192.168.100.42: vendor= host= modelo= portas=[]
+[18:13:40.283] [conexao] conexao 192.168.100.11 -> edge-star-shv-02-for2.facebook.com UDP/443
+[18:13:40.478] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.12
+[18:13:40.843] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.845] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.845] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.846] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.847] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.848] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:40.927] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:40.933] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->23.13.218.43
+[18:13:40.933] [conexao] conexao 192.168.100.35 -> a23-13-218-43.deploy.static.akamaitechnologies.com TCP/443
+[18:13:40.959] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:40.961] [site] site 192.168.100.35 a23-13-218-43.deploy.static.akamaitechnologies.com  ruido=False
+[18:13:41.549] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:41.553] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:41.560] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:41.564] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:41.576] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:41.561] [conexao] conexao 192.168.100.11 -> edge-sonar-mini-shv-02-for2.fbcdn.net UDP/443
+[18:13:41.578] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.309] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.311] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.312] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.313] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.314] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.316] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:42.552] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:13:42.575] [site] site 192.168.100.36 187-126-104-147.user.vtal.net.br  ruido=False
+[18:13:42.576] [conexao] conexao 192.168.100.36 -> 185.113.31.31 TCP/853
+[18:13:42.677] [conexao] conexao 192.168.100.36 -> xx-fbcdn-shv-02-for2.fbcdn.net TCP/443
+[18:13:42.686] [site] site 192.168.100.36 xx-fbcdn-shv-02-for2.fbcdn.net  ruido=False
+[18:13:42.928] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 151.101.251.10->192.168.100.62
+[18:13:42.964] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:13:42.964] [contador] contadores: pkts=25615 relay=0 veneno_ok=1068 sinkhole=737 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:13:43.018] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.023] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.024] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.025] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.027] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.031] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.292] [pkt] DROP 192.168.100.42 estado=blocked 161.117.251.70->192.168.100.42
+[18:13:43.735] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.737] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.738] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.738] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.739] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.740] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:43.907] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.12
+[18:13:44.410] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->187.126.104.147
+[18:13:44.441] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:44.442] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:44.443] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:44.444] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:44.445] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:44.446] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:44.704] [conexao] conexao 192.168.100.11 -> 8.222.143.109 TCP/443
+[18:13:44.705] [conexao] conexao 192.168.100.11 -> server-108-139-134-96.for50.r.cloudfront.net TCP/443
+[18:13:44.711] [site] site 192.168.100.11 server-108-139-134-96.for50.r.cloudfront.net  ruido=False
+[18:13:44.931] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:45.147] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.148] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.148] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.149] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.150] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.152] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.175] [conexao] conexao 192.168.100.42 -> 47.241.35.73 TCP/443
+[18:13:45.191] [site] site 192.168.100.11 www.google.com  ruido=False
+[18:13:45.499] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->142.251.152.119
+[18:13:45.501] [conexao] conexao 192.168.100.35 -> encrypted-tbn2.gstatic.com TCP/443
+[18:13:45.539] [site] site 192.168.100.35 encrypted-tbn2.gstatic.com  ruido=False
+[18:13:45.856] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.857] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.858] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.858] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.859] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.860] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:45.955] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->192.168.100.1
+[18:13:46.033] [tls] SNI 192.168.100.36 => gateway.facebook.com
+[18:13:46.043] [site] site 192.168.100.36 gateway.facebook.com  ruido=False
+[18:13:46.131] [pkt] DROP 192.168.100.42 estado=blocked 47.241.35.73->192.168.100.42
+[18:13:46.561] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:46.562] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:46.563] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:46.564] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:46.565] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:46.565] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:46.931] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:47.267] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.269] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.271] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.272] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.273] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.274] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.318] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->57.144.164.145
+[18:13:47.322] [conexao] conexao 192.168.100.35 -> a23-13-218-22.deploy.static.akamaitechnologies.com TCP/443
+[18:13:47.328] [site] site 192.168.100.35 a23-13-218-22.deploy.static.akamaitechnologies.com  ruido=False
+[18:13:47.328] [conexao] conexao 192.168.100.35 -> a95-101-183-113.deploy.static.akamaitechnologies.com TCP/443
+[18:13:47.335] [site] site 192.168.100.35 a95-101-183-113.deploy.static.akamaitechnologies.com  ruido=False
+[18:13:47.392] [tls] certificado de 57.144.164.145 medido: 1782 bytes
+[18:13:47.827] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->192.168.100.1
+[18:13:47.847] [site] site 192.168.100.35 redirector.googlevideo.com  ruido=True
+[18:13:47.976] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.976] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.977] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.978] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.979] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:47.980] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.083] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 81%
+[18:13:48.083] [contador] contadores: pkts=27906 relay=0 veneno_ok=1103 sinkhole=772 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:13:48.245] [pkt] DROP 192.168.100.42 estado=blocked 47.241.35.73->192.168.100.42
+[18:13:48.445] [site] site 192.168.100.36 connectivitycheck.gstatic.com  ruido=True
+[18:13:48.624] [site] site 192.168.100.36 www.google.com  ruido=False
+[18:13:48.681] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.682] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.683] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.684] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.685] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.688] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:48.957] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 151.101.251.10->192.168.100.62
+[18:13:49.039] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.96
+[18:13:49.042] [conexao] conexao 192.168.100.36 -> gateway.facebook.com TCP/443
+[18:13:49.390] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:49.391] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:49.391] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:49.393] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:49.394] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:49.395] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.096] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.097] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.098] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.099] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.099] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.100] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.267] [pkt] DROP 192.168.100.42 estado=blocked 47.241.35.73->192.168.100.42
+[18:13:50.805] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.806] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.807] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.808] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.809] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:50.810] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:51.009] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:51.078] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->8.222.153.188
+[18:13:51.080] [conexao] conexao 192.168.100.11 -> 8.222.153.188 TCP/443
+[18:13:51.512] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:51.513] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:51.514] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:51.515] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:51.516] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:51.517] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.224] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.227] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.230] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.232] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.234] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.240] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.317] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->142.251.156.17
+[18:13:52.322] [conexao] conexao 192.168.100.35 -> google TCP/443
+[18:13:52.342] [site] site 192.168.100.35 google  ruido=False
+[18:13:52.361] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->47.241.35.73
+[18:13:52.942] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.943] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.944] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.945] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.945] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:52.946] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:53.038] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:53.045] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->57.144.164.145
+[18:13:53.157] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->57.144.164.141
+[18:13:53.158] [conexao] conexao 192.168.100.11 -> edge-star-shv-02-for2.facebook.com UDP/443
+[18:13:53.181] [site] site 192.168.100.11 edge-star-shv-02-for2.facebook.com  ruido=False
+[18:13:53.233] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 69%
+[18:13:53.313] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:13:53.390] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=True
+[18:13:53.648] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:53.651] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:53.654] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:53.657] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:53.658] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:53.660] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.280] [conexao] conexao 192.168.100.36 -> encrypted-tbn2.gstatic.com TCP/80
+[18:13:54.293] [site] site 192.168.100.36 encrypted-tbn2.gstatic.com  ruido=False
+[18:13:54.362] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.363] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.364] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.365] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.366] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.368] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:54.391] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->47.241.106.243
+[18:13:54.392] [conexao] conexao 192.168.100.42 -> 47.241.106.243 TCP/443
+[18:13:54.494] [conexao] conexao 192.168.100.36 -> google TCP/443
+[18:13:54.505] [site] site 192.168.100.36 google  ruido=False
+[18:13:54.505] [conexao] conexao 192.168.100.36 -> 187-126-104-147.user.vtal.net.br UDP/443
+[18:13:54.506] [http] user-agent 192.168.100.36: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36
+[18:13:54.506] [http] http 192.168.100.36 host=www.google.com url=/generate_204
+[18:13:54.864] [conexao] conexao 192.168.100.11 -> edge-sonar-mini-shv-02-for2.fbcdn.net UDP/443
+[18:13:54.882] [site] site 192.168.100.11 edge-sonar-mini-shv-02-for2.fbcdn.net  ruido=False
+[18:13:55.057] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 151.101.251.10->192.168.100.62
+[18:13:55.071] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.074] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.076] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.077] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.079] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.080] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.088] [conexao] conexao 192.168.100.11 -> server-108-139-134-74.for50.r.cloudfront.net TCP/443
+[18:13:55.104] [site] site 192.168.100.11 server-108-139-134-74.for50.r.cloudfront.net  ruido=False
+[18:13:55.166] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->142.251.155.7
+[18:13:55.167] [tls] SNI 192.168.100.36 => play-fe.googleapis.com
+[18:13:55.181] [site] site 192.168.100.36 play-fe.googleapis.com  ruido=False
+[18:13:55.418] [conexao] conexao 192.168.100.42 -> 185.113.31.31 TCP/853
+[18:13:55.499] [pkt] DROP 192.168.100.35 estado=blocked 192.168.100.35->8.233.134.81
+[18:13:55.505] [conexao] conexao 192.168.100.35 -> 81.134.233.8.bc.googleusercontent.com TCP/443
+[18:13:55.514] [site] site 192.168.100.35 81.134.233.8.bc.googleusercontent.com  ruido=False
+[18:13:55.686] [pkt] DROP 192.168.100.11 estado=blocked 192.168.100.11->108.139.134.74
+[18:13:55.782] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.784] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.786] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.794] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.795] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:55.796] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.083] [contador] contadores: pkts=31709 relay=0 veneno_ok=1173 sinkhole=842 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:blocked, 192.168.100.11:blocked, 192.168.100.35:blocked, 192.168.100.36:blocked, 192.168.100.40:blocked, 192.168.100.42:blocked}
+[18:13:56.126] [acao] DESBLOQUEAR 192.168.100.3
+[18:13:56.499] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.499] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.501] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.503] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.505] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.507] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:56.667] [conexao] conexao 192.168.100.36 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:13:56.691] [site] site 192.168.100.36 edge-dgw-mini-shv-02-for2.facebook.com  ruido=False
+[18:13:56.930] [pkt] DROP 192.168.100.42 estado=blocked 57.145.30.3->192.168.100.42
+[18:13:57.058] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:57.209] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.211] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.212] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.213] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.215] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.216] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.225] [fw] fw_unblock 192.168.100.3 regras removidas
+[18:13:57.226] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.257] [acao] 192.168.100.3 desbloqueado
+[18:13:57.257] [acao] DESBLOQUEAR 192.168.100.11
+[18:13:57.590] [conexao] conexao 192.168.100.11 -> 43.98.184.88 TCP/443
+[18:13:57.919] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.921] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.923] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.925] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.928] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:57.929] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.363] [conexao] conexao 192.168.100.11 -> 8.222.162.171 TCP/443
+[18:13:58.480] [fw] fw_unblock 192.168.100.11 regras removidas
+[18:13:58.481] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.507] [acao] 192.168.100.11 desbloqueado
+[18:13:58.507] [acao] DESBLOQUEAR 192.168.100.35
+[18:13:58.631] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.632] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.633] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.633] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.635] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.638] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:58.923] [pkt] DROP 192.168.100.36 estado=blocked 192.168.100.36->142.251.152.119
+[18:13:58.924] [http] http 192.168.100.36 host=www.google.com url=/generate_204
+[18:13:59.015] [conexao] conexao 192.168.100.36 -> encrypted-tbn2.gstatic.com TCP/443
+[18:13:59.059] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:13:59.340] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.342] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.343] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.345] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.346] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.349] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.425] [site] site 192.168.100.35 r5---sn-u1gpv5-5j.googlevideo.com  ruido=True
+[18:13:59.443] [conexao] conexao 192.168.100.36 -> xx-fbcdn-shv-02-for2.fbcdn.net TCP/443
+[18:13:59.453] [site] site 192.168.100.36 xx-fbcdn-shv-02-for2.fbcdn.net  ruido=False
+[18:13:59.455] [tls] SNI 192.168.100.36 => lookaside.facebook.com
+[18:13:59.464] [site] site 192.168.100.36 lookaside.facebook.com  ruido=False
+[18:13:59.649] [fw] fw_unblock 192.168.100.35 regras removidas
+[18:13:59.650] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:13:59.677] [acao] 192.168.100.35 desbloqueado
+[18:13:59.677] [acao] DESBLOQUEAR 192.168.100.36
+[18:14:00.053] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.058] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.063] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.067] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.069] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.074] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.291] [pkt] DROP 192.168.100.42 estado=blocked 192.168.100.42->47.241.106.243
+[18:14:00.473] [conexao] conexao 192.168.100.11 -> 161.117.98.244 TCP/443
+[18:14:00.780] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.782] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.782] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.783] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.783] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.785] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.788] [fw] fw_unblock 192.168.100.36 regras removidas
+[18:14:00.789] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:00.807] [acao] 192.168.100.36 desbloqueado
+[18:14:00.807] [acao] DESBLOQUEAR 192.168.100.40
+[18:14:01.059] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:14:01.066] [conexao] conexao 192.168.100.42 -> google TCP/443
+[18:14:01.097] [site] site 192.168.100.42 google  ruido=False
+[18:14:01.113] [conexao] conexao 192.168.100.36 -> gateway.facebook.com TCP/443
+[18:14:01.150] [site] site 192.168.100.36 gateway.facebook.com  ruido=False
+[18:14:01.155] [conexao] conexao 192.168.100.42 -> cloudflare TCP/443
+[18:14:01.195] [site] site 192.168.100.42 cloudflare  ruido=False
+[18:14:01.245] [conexao] conexao 192.168.100.42 -> 47.241.35.89 TCP/443
+[18:14:01.325] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 81%
+[18:14:01.325] [contador] contadores: pkts=35129 relay=0 veneno_ok=1226 sinkhole=876 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:spy, 192.168.100.11:spy, 192.168.100.35:spy, 192.168.100.36:spy, 192.168.100.40:spy, 192.168.100.42:blocked}
+[18:14:01.489] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:01.492] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:01.493] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:01.494] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:01.503] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:01.506] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.176] [fw] fw_unblock 192.168.100.40 regras removidas
+[18:14:02.197] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.209] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.220] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.221] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.226] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.229] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.247] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.251] [acao] 192.168.100.40 desbloqueado
+[18:14:02.251] [acao] DESBLOQUEAR 192.168.100.42
+[18:14:02.569] [tls] SNI 192.168.100.36 => gateway.facebook.com
+[18:14:02.650] [conexao] conexao 192.168.100.42 -> 103.167.27.135 TCP/443
+[18:14:02.857] [conexao] conexao 192.168.100.42 -> 2.17.45.204 TCP/443
+[18:14:02.953] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.960] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.966] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.972] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.974] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:02.980] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.045] [site] site 192.168.100.42 cloudflare.com  ruido=False
+[18:14:03.053] [conexao] conexao 192.168.100.42 -> 2.17.45.239 TCP/443
+[18:14:03.060] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 151.101.251.10->192.168.100.62
+[18:14:03.124] [conexao] conexao 192.168.100.36 -> instagram/facebook TCP/80
+[18:14:03.138] [site] site 192.168.100.36 instagram/facebook  ruido=False
+[18:14:03.566] [fw] fw_unblock 192.168.100.42 regras removidas
+[18:14:03.569] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.690] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.693] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.694] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.705] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.706] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.708] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:03.870] [conexao] conexao 192.168.100.42 -> 103.167.26.140 TCP/14000
+[18:14:03.872] [conexao] conexao 192.168.100.42 -> edge-dgw-mini-shv-02-for2.facebook.com TCP/443
+[18:14:03.894] [site] site 192.168.100.42 edge-dgw-mini-shv-02-for2.facebook.com  ruido=False
+[18:14:04.026] [conexao] conexao 192.168.100.42 -> 103.167.26.178 UDP/443
+[18:14:04.414] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:04.415] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:04.415] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:04.416] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:04.417] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:04.418] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:04.863] [fwd] liga-sistema: RemoteAccess nao subiu
+[18:14:04.863] [acao] repasse religado
+[18:14:04.881] [acao] 192.168.100.42 desbloqueado
+[18:14:05.120] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.121] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.122] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.122] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.123] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.123] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.135] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 151.101.251.10->192.168.100.62
+[18:14:05.775] [conexao] conexao 192.168.100.11 -> 8.222.169.127 TCP/443
+[18:14:05.827] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.833] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.834] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.834] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.834] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.835] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:05.931] [conexao] conexao 192.168.100.35 -> 71.18.118.231 TCP/443
+[18:14:06.356] [conexao] conexao 192.168.100.3 -> 52.223.15.179 TCP/443
+[18:14:06.458] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 82%
+[18:14:06.460] [contador] contadores: pkts=40371 relay=0 veneno_ok=1300 sinkhole=878 direto=0 perdidos=0 fila=0 devices=6 estados={192.168.100.3:spy, 192.168.100.11:spy, 192.168.100.35:spy, 192.168.100.36:spy, 192.168.100.40:spy, 192.168.100.42:spy}
+[18:14:06.545] [veneno] veneno -> 192.168.100.3 mac=74:f7:f6:47:75:59 anunciando=f4:3b:d8:5c:55:e9
+[18:14:06.546] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:06.547] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:06.547] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:06.548] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:06.549] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.138] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:14:07.180] [site] site 192.168.100.42 www.google.cn  ruido=False
+[18:14:07.188] [site] site 192.168.100.42 connectivitycheck.gstatic.com  ruido=True
+[18:14:07.250] [veneno] veneno -> 192.168.100.11 mac=8c:aa:ce:06:cd:3b anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.251] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.251] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.253] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.255] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.388] [conexao] conexao 192.168.100.35 -> a95-101-183-113.deploy.static.akamaitechnologies.com TCP/443
+[18:14:07.396] [site] site 192.168.100.35 a95-101-183-113.deploy.static.akamaitechnologies.com  ruido=False
+[18:14:07.493] [fw] fw_forte 192.168.100.3 ligar=False
+[18:14:07.493] [veneno] restaurando 192.168.100.3 mac=74:f7:f6:47:75:59 (6x)
+[18:14:07.757] [acao] 192.168.100.3 liberado
+[18:14:07.957] [veneno] veneno -> 192.168.100.35 mac=fa:37:db:16:b4:a6 anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.958] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.958] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:07.959] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:08.026] [fw] fw_forte 192.168.100.11 ligar=False
+[18:14:08.028] [veneno] restaurando 192.168.100.11 mac=8c:aa:ce:06:cd:3b (6x)
+[18:14:08.299] [acao] 192.168.100.11 liberado
+[18:14:08.629] [fw] fw_forte 192.168.100.35 ligar=False
+[18:14:08.631] [veneno] restaurando 192.168.100.35 mac=fa:37:db:16:b4:a6 (6x)
+[18:14:08.661] [veneno] veneno -> 192.168.100.36 mac=c2:d4:13:68:1d:06 anunciando=f4:3b:d8:5c:55:e9
+[18:14:08.662] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:08.666] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:08.696] [site] site 192.168.100.35 rr3---sn-uxaxh5g-8pml.googlevideo.com  ruido=True
+[18:14:08.711] [site] site 192.168.100.35 rr1---sn-uxaxh5g-8pml.googlevideo.com  ruido=True
+[18:14:08.783] [conexao] conexao 192.168.100.36 -> play-fe.googleapis.com TCP/443
+[18:14:08.870] [conexao] conexao 192.168.100.42 -> test-gateway.instagram.com TCP/443
+[18:14:08.892] [site] site 192.168.100.42 test-gateway.instagram.com  ruido=False
+[18:14:08.894] [conexao] conexao 192.168.100.42 -> 57.144.164.192 TCP/443
+[18:14:08.894] [conexao] conexao 192.168.100.42 -> edge-star-shv-02-for2.facebook.com TCP/443
+[18:14:08.921] [acao] 192.168.100.35 liberado
+[18:14:08.934] [site] site 192.168.100.42 edge-star-shv-02-for2.facebook.com  ruido=False
+[18:14:09.012] [conexao] conexao 192.168.100.36 -> encrypted-tbn2.gstatic.com TCP/80
+[18:14:09.013] [http] http 192.168.100.36 host=www.google.com url=/generate_204
+[18:14:09.032] [site] site 192.168.100.36 www.google.com /generate_204 ruido=False
+[18:14:09.145] [pkt] frame sem aparelho conhecido dst=f4:3b:d8:5c:55:e9 35.190.46.17->192.168.100.62
+[18:14:09.362] [fw] fw_forte 192.168.100.36 ligar=False
+[18:14:09.363] [veneno] restaurando 192.168.100.36 mac=c2:d4:13:68:1d:06 (6x)
+[18:14:09.370] [veneno] veneno -> 192.168.100.40 mac=96:b0:1b:69:f8:55 anunciando=f4:3b:d8:5c:55:e9
+[18:14:09.372] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:09.379] [conexao] conexao 192.168.100.42 -> 191.45.48.161 TCP/443
+[18:14:09.382] [conexao] conexao 192.168.100.35 -> ad.doubleclick.net TCP/443
+[18:14:09.391] [site] site 192.168.100.35 ad.doubleclick.net  ruido=False
+[18:14:09.584] [conexao] conexao 192.168.100.36 -> lookaside.facebook.com TCP/443
+[18:14:09.626] [acao] 192.168.100.36 liberado
+[18:14:09.948] [fw] fw_forte 192.168.100.40 ligar=False
+[18:14:09.948] [veneno] restaurando 192.168.100.40 mac=96:b0:1b:69:f8:55 (6x)
+[18:14:10.074] [veneno] veneno -> 192.168.100.42 mac=46:32:0b:f2:33:cc anunciando=f4:3b:d8:5c:55:e9
+[18:14:10.226] [acao] 192.168.100.40 liberado
+[18:14:10.553] [fw] fw_forte 192.168.100.42 ligar=False
+[18:14:10.554] [veneno] restaurando 192.168.100.42 mac=46:32:0b:f2:33:cc (6x)
+[18:14:10.927] [acao] 192.168.100.42 liberado
+[18:14:10.928] [acao] captura desligada.
+[18:14:10.935] [sniff] sniffer: laco encerrado normalmente
+[18:14:10.950] [fim] shutdown iniciado
+[18:14:11.181] [portal] portal desligado
+[18:14:11.187] [ipv6] RA com routerlifetime=0 enviado
+[18:14:11.188] [veneno] restaurando 192.168.100.3 mac=74:f7:f6:47:75:59 (2x)
+[18:14:11.284] [veneno] restaurando 192.168.100.11 mac=8c:aa:ce:06:cd:3b (2x)
+[18:14:11.381] [veneno] restaurando 192.168.100.35 mac=fa:37:db:16:b4:a6 (2x)
+[18:14:11.471] [veneno] restaurando 192.168.100.36 mac=c2:d4:13:68:1d:06 (2x)
+[18:14:11.565] [veneno] restaurando 192.168.100.40 mac=96:b0:1b:69:f8:55 (2x)
+[18:14:11.651] [wifi] wifi:     Estado                  : Conectado |     SSID                   : Bar do louro |     AP BSSID               : 84:3c:99:72:c7:8f |     Canal                : 4 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 70%
+[18:14:11.657] [veneno] restaurando 192.168.100.42 mac=46:32:0b:f2:33:cc (2x)
+[18:14:11.750] [acao] proxy desligado
+[18:14:11.760] [arp] tabela ARP:
+Interface: 192.168.100.62 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.100.1         84-3c-99-72-c7-8f     dinƒmico  
+  192.168.100.3         74-f7-f6-47-75-59     dinƒmico  
+  192.168.100.11        8c-aa-ce-06-cd-3b     dinƒmico  
+  192.168.100.35        fa-37-db-16-b4-a6     dinƒmico  
+  192.168.100.36        c2-d4-13-68-1d-06     dinƒmico  
+  192.168.100.42        46-32-0b-f2-33-cc     dinƒmico  
+  192.168.100.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.6.0.0             01-00-5e-06-00-00     est tico  
+  239.7.0.0             01-00-5e-07-00-00     est tico  
+  239.8.0.0             01-00-5e-08-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[18:14:11.855] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=False
+[18:14:12.139] [fwd] desliga-sistema: forwarding desabilitado e servico parado
+[18:14:12.140] [fim] === encerrando ===

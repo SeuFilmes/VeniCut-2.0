@@ -1,0 +1,1209 @@
+[08:03:46.020] [inicio] === VeniceCut 5.9.4 ===
+[08:03:46.020] [inicio] python 3.14.3 em win32
+[08:03:46.020] [inicio] admin=True pasta=D:\venicut 1.0
+[08:03:46.020] [inicio] iface=Wi-Fi ip=192.168.1.86 mac=f4:3b:d8:5c:55:e9
+[08:03:46.020] [inicio] gateway=192.168.1.1 gw_mac=48:d6:82:2e:58:c8 modo_fwd=auto hotspot=False
+[08:03:46.020] [inicio] arquivo de trace: D:\venicut 1.0\diagnostico_20261216_080346.log
+[08:03:46.152] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 28%
+[08:03:46.207] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:03:46.272] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x0'] RemoteAccess=? fwd_cortado=False
+[08:03:46.273] [acao] VERSAO 5.9.4 carregada
+[08:03:47.772] [fwd] liga-sistema: forwarding habilitado no kernel
+[08:03:47.772] [acao] Roteamento do Windows ativo.
+[08:03:47.772] [acao] modo transparencia: nomes por SNI/DNS/PTR, quic preservado
+[08:03:48.184] [acao] varrendo 192.168.1.0/24
+[08:03:48.364] [acao] rede com bandas separadas: conectado em 'BARBEARIA JOAO_5G', banda irma visivel: BARBEARIA JOAO_2G. Normalmente e a mesma LAN/gateway, mas se um aparelho sumir do scan, confira se ele esta na outra banda.
+[08:03:48.364] [wifi] bandas: ssid_atual=BARBEARIA JOAO_5G irmas=['BARBEARIA JOAO_2G']
+[08:03:51.192] [scan] varredura 192.168.1.0/24: 5 resposta(s) [('192.168.1.1', '48:d6:82:2e:58:c8'), ('192.168.1.2', 'bc:ad:ae:26:bf:ff'), ('192.168.1.255', 'ff:ff:ff:ff:ff:ff'), ('192.168.1.3', '7c:aa:de:92:31:37'), ('192.168.1.4', '28:6b:b4:0e:49:fa')]
+[08:03:51.193] [acao] 3 aparelho(s) novo(s)
+[08:03:51.357] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 28%
+[08:03:51.357] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=3 estados={192.168.1.2:ok, 192.168.1.3:ok, 192.168.1.4:ok}
+[08:03:57.385] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 38%
+[08:03:57.385] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=3 estados={192.168.1.2:ok, 192.168.1.3:ok, 192.168.1.4:ok}
+[08:04:02.300] [acao] varrendo 192.168.1.0/24
+[08:04:02.659] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 26%
+[08:04:02.747] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:04:02.813] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:04:03.174] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:03.174] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:05.348] [scan] varredura 192.168.1.0/24: 7 resposta(s) [('192.168.1.1', '48:d6:82:2e:58:c8'), ('192.168.1.2', 'bc:ad:ae:26:bf:ff'), ('192.168.1.24', '7c:aa:de:92:31:37'), ('192.168.1.255', 'ff:ff:ff:ff:ff:ff'), ('192.168.1.3', '7c:aa:de:92:31:37'), ('192.168.1.4', '28:6b:b4:0e:49:fa'), ('192.168.1.83', 'b2:ea:ed:2c:23:bb')]
+[08:04:05.348] [acao] 1 aparelho(s) novo(s)
+[08:04:05.348] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:05.349] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:05.349] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:05.349] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:05.515] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.24:ok, 192.168.1.83:ok}
+[08:04:08.233] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:08.234] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:08.234] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:08.234] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:10.727] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 24%
+[08:04:10.727] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:11.811] [finger] finger 192.168.1.2: vendor=AltoBeam Inc. host= modelo= portas=[554]
+[08:04:15.195] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:15.195] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:15.195] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:15.196] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:16.339] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:04:16.339] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:20.642] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:20.642] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:20.643] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:20.643] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:21.042] [finger] finger 192.168.1.2: vendor=AltoBeam Inc. host= modelo= portas=[554]
+[08:04:21.981] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 28%
+[08:04:22.225] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:04:22.460] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:04:26.074] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:26.074] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:26.074] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:26.074] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:28.348] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:31.186] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:31.186] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:31.186] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:31.186] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:31.780] [finger] finger 192.168.1.24: vendor=AltoBeam Inc. host= modelo= portas=[80, 554]
+[08:04:33.521] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 27%
+[08:04:33.521] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:36.332] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:36.332] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:36.332] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:36.332] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:36.486] [acao] procurando cameras (ONVIF, SSDP e RTSP na sub-rede)...
+[08:04:38.792] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 26%
+[08:04:38.793] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:39.006] [cam] cameras encontradas: {'192.168.1.2': 'rtsp://192.168.1.2:554', '192.168.1.3': 'rtsp://192.168.1.3:554', '192.168.1.24': 'rtsp://192.168.1.24:554'}
+[08:04:39.007] [acao] cameras: 3
+[08:04:41.394] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:41.394] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:41.394] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:41.394] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:41.538] [finger] finger 192.168.1.4: vendor=SJIT Co., Ltd. host= modelo= portas=[]
+[08:04:41.981] [acao] ffmpeg nao encontrado no PATH
+[08:04:43.911] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 26%
+[08:04:43.973] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:04:44.040] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:04:44.814] [acao] ffmpeg nao encontrado no PATH
+[08:04:46.182] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:46.444] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:46.444] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:46.444] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:46.444] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:46.831] [acao] ffmpeg nao encontrado no PATH
+[08:04:51.979] [finger] finger 192.168.1.4: vendor=SJIT Co., Ltd. host= modelo= portas=[]
+[08:04:53.780] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:04:53.780] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:04:53.831] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:53.832] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:53.832] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:53.832] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:56.816] [finger] finger 192.168.1.24: vendor=AltoBeam Inc. host= modelo= portas=[80, 554]
+[08:04:59.109] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:59.109] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:59.109] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:04:59.109] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:04:59.288] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 23%
+[08:04:59.289] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:04.164] [acao] procurando cameras (ONVIF, SSDP e RTSP na sub-rede)...
+[08:05:04.203] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:04.203] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:04.203] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:04.204] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:04.512] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 26%
+[08:05:04.630] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:05:04.732] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:05:06.690] [cam] cameras encontradas: {'192.168.1.2': 'rtsp://192.168.1.2:554', '192.168.1.3': 'rtsp://192.168.1.3:554', '192.168.1.24': 'rtsp://192.168.1.24:554'}
+[08:05:06.691] [acao] cameras: 3
+[08:05:07.936] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:09.278] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:09.278] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:09.278] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:09.278] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:13.091] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:05:13.091] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:14.329] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:14.329] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:14.329] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:14.329] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:18.199] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 38%
+[08:05:18.199] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:19.398] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:19.398] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:19.398] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:19.398] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:20.957] [finger] finger 192.168.1.83: vendor= host= modelo= portas=[]
+[08:05:23.903] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 35%
+[08:05:24.180] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:05:24.448] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:05:24.781] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:24.781] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:24.781] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:24.781] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:30.003] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:30.003] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:30.003] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:30.003] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:35.283] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:35.283] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:35.283] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:35.283] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:35.401] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:40.413] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:40.414] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:40.414] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:40.414] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:40.659] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 24%
+[08:05:40.660] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:45.462] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:45.462] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:45.462] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:45.462] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:45.761] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 24%
+[08:05:45.761] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:50.541] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:50.541] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:50.541] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:50.541] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:50.901] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 24%
+[08:05:50.986] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:05:51.071] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:05:54.267] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:05:55.605] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:55.605] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:55.605] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:05:55.605] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:05:59.546] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 25%
+[08:05:59.546] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:00.758] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:00.759] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:00.759] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:00.759] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:04.692] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 29%
+[08:06:04.693] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:05.849] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:05.849] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:05.849] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:05.849] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:09.850] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 29%
+[08:06:09.931] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:06:09.995] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:06:10.950] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:10.950] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:10.950] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:10.950] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:14.499] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:16.075] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:16.075] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:16.075] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:16.075] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:19.823] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 50%
+[08:06:19.823] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:21.170] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:21.170] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:21.170] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:21.170] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:22.690] [acao] procurando cameras (ONVIF, SSDP e RTSP na sub-rede)...
+[08:06:24.981] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 28%
+[08:06:24.981] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:25.204] [cam] cameras encontradas: {'192.168.1.2': 'rtsp://192.168.1.2:554', '192.168.1.24': 'rtsp://192.168.1.24:554'}
+[08:06:25.209] [acao] cameras: 2
+[08:06:26.256] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:26.256] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:26.256] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:26.256] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:27.972] [acao] procurando cameras (ONVIF, SSDP e RTSP na sub-rede)...
+[08:06:30.110] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 27%
+[08:06:30.175] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:06:30.248] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:06:30.492] [cam] cameras encontradas: {'192.168.1.2': 'rtsp://192.168.1.2:554', '192.168.1.3': 'rtsp://192.168.1.3:554', '192.168.1.24': 'rtsp://192.168.1.24:554'}
+[08:06:30.494] [acao] cameras: 3
+[08:06:31.377] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:31.377] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:31.377] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:31.377] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:33.992] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:36.508] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:36.509] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:36.509] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:36.509] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:39.305] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 32%
+[08:06:39.305] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:41.639] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:41.639] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:41.639] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:41.639] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:44.488] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:06:44.488] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:46.865] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:46.865] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:46.865] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:46.865] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:49.684] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 31%
+[08:06:49.785] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:06:49.870] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:06:51.949] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:51.949] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:51.949] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:51.949] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:53.202] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:06:57.006] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:57.006] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:57.006] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:06:57.006] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:06:58.331] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 34%
+[08:06:58.331] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:02.613] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:02.613] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:02.614] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:02.614] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:03.538] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 38%
+[08:07:03.538] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:07.698] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:07.698] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:07.698] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:07.698] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:08.718] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:07:08.837] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:07:08.952] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:07:12.372] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:12.796] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:12.796] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:12.796] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:12.796] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:17.523] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 31%
+[08:07:17.523] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:17.868] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:17.868] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:17.868] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:17.868] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:22.707] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 29%
+[08:07:22.707] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:22.968] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:22.968] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:22.968] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:22.968] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:27.869] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:07:27.966] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:07:28.057] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:07:28.075] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:28.075] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:28.075] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:28.075] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:30.793] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:33.132] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:33.132] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:33.132] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:33.132] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:35.997] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:07:35.997] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:38.201] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:38.201] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:38.201] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:38.201] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:41.207] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:07:41.207] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:43.277] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:43.277] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:43.277] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:43.277] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:46.346] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:07:46.422] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:07:46.484] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:07:48.377] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:48.377] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:48.377] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:48.377] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:49.289] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:53.456] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:53.456] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:53.456] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:53.456] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:54.461] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:07:54.461] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:07:58.553] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:58.553] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:58.553] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:07:58.553] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:07:59.604] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:07:59.604] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:03.623] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:03.623] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:03.623] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:03.623] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:04.736] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 35%
+[08:08:04.805] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:08:04.862] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:08:07.969] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:08.723] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:08.723] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:08.723] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:08.723] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:13.107] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:08:13.107] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:13.795] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:13.795] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:13.795] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:13.795] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:18.304] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:08:18.304] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:18.868] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:18.868] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:18.868] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:18.868] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:23.654] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:08:23.774] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:08:23.839] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:08:23.965] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:23.966] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:23.966] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:23.966] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:26.567] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:29.078] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:29.078] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:29.078] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:29.078] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:31.780] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:08:31.780] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:34.144] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:34.144] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:34.144] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:34.144] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:36.931] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 50%
+[08:08:36.932] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:39.212] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:39.212] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:39.212] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:39.212] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:42.121] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:08:42.196] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:08:42.270] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:08:44.293] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:44.293] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:44.293] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:44.293] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:44.812] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:49.371] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:49.371] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:49.371] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:49.371] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:49.939] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:08:49.939] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:54.439] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:54.440] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:54.440] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:54.440] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:55.082] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:08:55.082] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:08:59.508] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:59.508] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:08:59.508] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:08:59.508] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:00.222] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:09:00.306] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:09:00.367] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:09:03.051] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:04.610] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:04.610] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:04.611] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:04.611] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:08.192] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:09:08.192] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:09.708] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:09.708] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:09.708] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:09.708] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:13.353] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:09:13.354] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:14.792] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:14.792] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:14.792] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:14.792] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:18.511] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 33%
+[08:09:18.615] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:09:18.713] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:09:19.899] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:19.899] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:19.899] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:19.899] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:22.046] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:24.949] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:24.949] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:24.949] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:24.949] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:27.132] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:09:27.132] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:29.060] [acao] procurando cameras (ONVIF, SSDP e RTSP na sub-rede)...
+[08:09:30.000] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:30.000] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:30.000] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:30.000] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:31.578] [cam] cameras encontradas: {'192.168.1.2': 'rtsp://192.168.1.2:554', '192.168.1.3': 'rtsp://192.168.1.3:554', '192.168.1.24': 'rtsp://192.168.1.24:554'}
+[08:09:31.578] [acao] cameras: 3
+[08:09:32.226] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:09:32.226] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:35.055] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:35.055] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:35.055] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:35.055] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:37.333] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:09:37.394] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:09:37.436] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:09:38.896] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:40.141] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:40.142] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:40.142] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:40.142] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:44.038] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:09:44.038] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:45.210] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:45.210] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:45.210] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:45.210] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:49.198] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 38%
+[08:09:49.198] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:09:50.311] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:50.311] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:50.311] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:50.311] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:54.343] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:09:54.415] [arp] tabela ARP:
+Interface: 192.168.1.86 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  192.168.1.1           48-d6-82-2e-58-c8     dinƒmico  
+  192.168.1.2           bc-ad-ae-26-bf-ff     dinƒmico  
+  192.168.1.3           7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.4           28-6b-b4-0e-49-fa     dinƒmico  
+  192.168.1.24          7c-aa-de-92-31-37     dinƒmico  
+  192.168.1.83          b2-ea-ed-2c-23-bb     dinƒmico  
+  192.168.1.255         ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.2             01-00-5e-00-00-02     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  224.0.0.253           01-00-5e-00-00-fd     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:09:54.493] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:09:55.392] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:55.392] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:09:55.392] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:09:55.392] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:10:00.473] [acao] 192.168.1.24 -> 192.168.1.3: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:10:00.473] [vigia] ip mudou: 192.168.1.24 -> 192.168.1.3 mac=7c:aa:de:92:31:37 estado=ok
+[08:10:00.473] [acao] 192.168.1.3 -> 192.168.1.24: mesmo aparelho (MAC 7c:aa:de:92:31:37), mantendo historico e estado 'ok'
+[08:10:00.473] [vigia] ip mudou: 192.168.1.3 -> 192.168.1.24 mac=7c:aa:de:92:31:37 estado=ok
+[08:10:05.560] [acao] REDE MUDOU: antes 192.168.1.86 via gateway 192.168.1.1, agora 169.254.36.47 via 169.254.36.1. Fechando a vigilancia desta rede antiga; feche e abra o VeniceCut de novo para o ARP/relay funcionarem direito na rede nova.
+[08:10:05.560] [wifi] rede mudou: gw 192.168.1.1->169.254.36.1 ip 192.168.1.86->169.254.36.47
+[08:10:05.560] [acao] RESTAURAR TUDO
+[08:10:05.812] [fw] fw_forte 192.168.1.2 ligar=False
+[08:10:05.812] [veneno] restaurando 192.168.1.2 mac=bc:ad:ae:26:bf:ff (6x)
+[08:10:05.814] [envio] envio: socket L2 aberto
+[08:10:06.275] [fw] fw_forte 192.168.1.4 ligar=False
+[08:10:06.277] [veneno] restaurando 192.168.1.4 mac=28:6b:b4:0e:49:fa (6x)
+[08:10:06.767] [fw] fw_forte 192.168.1.83 ligar=False
+[08:10:06.767] [veneno] restaurando 192.168.1.83 mac=b2:ea:ed:2c:23:bb (6x)
+[08:10:07.293] [fw] fw_forte 192.168.1.24 ligar=False
+[08:10:07.293] [veneno] restaurando 192.168.1.24 mac=7c:aa:de:92:31:37 (6x)
+[08:10:08.885] [fwd] liga-sistema: forwarding habilitado no kernel
+[08:10:08.885] [acao] Rede restaurada.
+[08:10:08.885] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:14.017] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:10:14.017] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:19.284] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 50%
+[08:10:19.284] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:24.449] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:10:24.519] [arp] tabela ARP:
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:10:24.587] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:10:24.587] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:29.721] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:10:29.721] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:34.877] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:10:34.877] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:39.997] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:10:40.053] [arp] tabela ARP:
+Interface: 169.254.198.185 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:10:40.117] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:10:40.117] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:45.284] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:10:45.284] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:50.471] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 40%
+[08:10:50.472] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:10:55.567] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 50%
+[08:10:55.605] [arp] tabela ARP:
+Interface: 169.254.198.185 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:10:55.659] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:10:55.659] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:00.781] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 50%
+[08:11:00.781] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:05.946] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:11:05.946] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:11.045] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:11.088] [arp] tabela ARP:
+Interface: 169.254.198.185 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:11:11.141] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:11:11.141] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:16.268] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:16.268] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:21.356] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:21.356] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:26.489] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:26.543] [arp] tabela ARP:
+Interface: 169.254.198.185 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:11:26.598] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:11:26.598] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:31.702] [wifi] wifi:     Estado                  : Desconectado
+[08:11:31.702] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:36.833] [wifi] wifi:     Estado                  : Desconectado
+[08:11:36.834] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:42.035] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:42.097] [arp] tabela ARP:
+Interface: 169.254.198.185 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:11:42.157] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:11:42.157] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:47.304] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:47.304] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:52.439] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:52.439] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:11:57.608] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 43%
+[08:11:57.675] [arp] tabela ARP:
+Interface: 169.254.198.185 --- 0x8
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:11:57.761] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:11:57.761] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:12:02.900] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 46%
+[08:12:02.900] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:12:08.049] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_5G |     AP BSSID               : 48:d6:82:5e:58:c9 |     Canal                : 100 |     AutenticaÃ§Ã£o         : WPA3-Personal  (H2E) |     Sinal                 : 50%
+[08:12:08.049] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:12:13.197] [wifi] wifi:     Estado                  : descobrindo
+[08:12:13.256] [arp] tabela ARP:
+Interface: 169.254.36.47 --- 0x11
+  Endere‡o IP           Endere‡o f¡sico       Tipo
+  169.254.255.255       ff-ff-ff-ff-ff-ff     est tico  
+  224.0.0.22            01-00-5e-00-00-16     est tico  
+  224.0.0.251           01-00-5e-00-00-fb     est tico  
+  224.0.0.252           01-00-5e-00-00-fc     est tico  
+  235.54.0.0            01-00-5e-36-00-00     est tico  
+  239.255.255.250       01-00-5e-7f-ff-fa     est tico  
+  255.255.255.255       ff-ff-ff-ff-ff-ff     est tico
+[08:12:13.322] [fwd] forwarding: IPEnableRouter=['IPEnableRouter    REG_DWORD    0x1'] RemoteAccess=? fwd_cortado=False
+[08:12:13.322] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:12:18.465] [wifi] wifi:     Estado                  : Conectado |     SSID                   : BARBEARIA JOAO_2G |     AP BSSID               : 48:d6:82:2e:58:c8 |     Canal                : 3 |     AutenticaÃ§Ã£o         : WPA2-Personal |     Sinal                 : 80%
+[08:12:18.465] [contador] contadores: pkts=0 relay=0 veneno_ok=0 sinkhole=0 direto=0 perdidos=0 fila=0 devices=4 estados={192.168.1.2:ok, 192.168.1.4:ok, 192.168.1.83:ok, 192.168.1.24:ok}
+[08:12:20.128] [fim] shutdown iniciado
+[08:12:20.249] [portal] portal desligado
+[08:12:20.368] [ipv6] RA com routerlifetime=0 enviado
+[08:12:20.368] [veneno] restaurando 192.168.1.2 mac=bc:ad:ae:26:bf:ff (2x)
+[08:12:20.456] [veneno] restaurando 192.168.1.4 mac=28:6b:b4:0e:49:fa (2x)
+[08:12:20.541] [veneno] restaurando 192.168.1.83 mac=b2:ea:ed:2c:23:bb (2x)
+[08:12:20.627] [veneno] restaurando 192.168.1.24 mac=7c:aa:de:92:31:37 (2x)
+[08:12:20.715] [acao] proxy desligado
+[08:12:20.993] [fwd] desliga-sistema: forwarding desabilitado e servico parado
+[08:12:20.993] [fim] === encerrando ===
